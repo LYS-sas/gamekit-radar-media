@@ -6,3 +6,4 @@
 | 2026-12-02 | Vice City 2002 guide complet | B (promesse) | | |
 | 2026-12-03 | Hélico 5 spots | B (promesse) | | |
 | 2026-12-03 | Ouragans | A (gain chiffré) | | |
+| 2026-12-04 | 3 voitures en or | B (promesse : dont 1 sans clé) | | |
