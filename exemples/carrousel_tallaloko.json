@@ -1,0 +1,78 @@
+{
+ "sortie": "/tmp/exemple_tallaloko",
+ "etiquette": "ÉTAPE",
+ "couverture": {
+  "image": "bigfoot/clips/Marais.jpg",
+  "pos": "50%",
+  "etiquette": "GTA 6 · MYSTÈRE RÉSOLU",
+  "titre": "La pièce|secrète",
+  "sous_titre": "67 200 $ à la clé",
+  "swipe": "Le chemin complet, avec les cartes →"
+ },
+ "pages": [
+  {
+   "image": "voitures/clips/Jason_Duval_19.jpg",
+   "pos": "70%",
+   "num": "!",
+   "etiquette": "AVANT DE PARTIR",
+   "titre": "Finis le|chapitre 2",
+   "texte": "Sinon la porte du chalet reste fermée et le digicode ne marche pas. Prends aussi une combinaison de plongée sur le bateau de Kenton."
+  },
+  {
+   "carte": "cartes/tallaloko/v1/uw.jpg",
+   "image": "tresors/clips/Keys_07.jpg",
+   "num": "1",
+   "etiquette": "E-MAIL 1",
+   "titre": "La station sous l'eau",
+   "texte": "Plonge à 2 km à l'ouest de la base militaire. Entre par la grille du dessous et prends en photo le dernier e-mail du portable."
+  },
+  {
+   "carte": "cartes/tallaloko/v1/poppers.jpg",
+   "image": "argent/clips/Lucia_Caminos_08.jpg",
+   "num": "2",
+   "etiquette": "E-MAIL 2",
+   "titre": "Poppers, Watson Bay",
+   "texte": "Entre dans la réserve du magasin. Ouvre l'e-mail de Marcus Fielding sur l'ordi et [[prends-le en photo]] : le lire ne suffit pas."
+  },
+  {
+   "image": "secrets5/clips/Mount_Kalaga_National_Park_04.jpg",
+   "pos": "60%",
+   "num": "3",
+   "etiquette": "LE RACCOURCI",
+   "couleur": "j",
+   "titre": "Le code|7304",
+   "texte": "Il vient de 4 statues : Blanco Memorial, Dalton Island, l'amphithéâtre de Tallaloko et Manifest Canyon. Pas besoin d'y aller."
+  },
+  {
+   "carte": "cartes/tallaloko/v1/chalet.jpg",
+   "image": "kalaga/clips/MK_06.jpg",
+   "num": "4",
+   "etiquette": "LE CHALET",
+   "titre": "Evergreen Cabin",
+   "texte": "Côté ouest du lac Tallaloko, le chalet à étage sous la grande villa. Monte et tape [[7304]] sur le digicode."
+  },
+  {
+   "image": "argent/clips/Vice_City_22.jpg",
+   "pos": "50%",
+   "num": "$",
+   "etiquette": "LE BUTIN",
+   "couleur": "j",
+   "titre": "Ce que|tu trouves",
+   "texte": "Des bijoux pour [[67 200 $]] (à revendre chez un receleur), le Tallaloko Knife, une arme unique, et une salle de rituel."
+  },
+  {
+   "image": "grassrivers/clips/Grassrivers_05.jpg",
+   "pos": "50%",
+   "num": "?",
+   "etiquette": "PAS FINI",
+   "titre": "Le mystère|continue",
+   "texte": "Le projecteur raconte les Tallaloko Lovers, un club secret de riches aux rituels masqués. D'autres symboles restent inexpliqués."
+  }
+ ],
+ "fin": {
+  "titre": "Ta théorie ?",
+  "question": "Commente 7304 si tu as ouvert la porte 🔪",
+  "cta": "ABONNE-TOI : 2 GUIDES PAR JOUR",
+  "sources": "Sources : RockstarINTEL, GTA Series Videos, MrDalekJD (nov. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0). Images : Rockstar Games."
+ }
+}

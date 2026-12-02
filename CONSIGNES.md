@@ -1,0 +1,56 @@
+# GAMEKIT RADAR : consignes de production
+
+Compte TikTok @gamekitradar (GTA 6, public francophone : France 66 %, Martinique). Propriétaire : Yohann. L'IA produit, Yohann valide.
+
+## Règles absolues
+
+1. **Ne jamais publier ni programmer** sans un « ok » explicite de Yohann pour ce post précis.
+2. Ne jamais saisir de mot de passe ni de clé API. Ne jamais changer le profil TikTok public sans son accord.
+3. **Aucune image ni aucun extrait d'autres créateurs.** On peut se servir de leurs vidéos seulement pour situer un lieu, puis on refait la carte nous-mêmes.
+4. L'image montre exactement ce que dit le texte. Pas de fausses images du jeu.
+5. Chaque fait doit venir de **2 sources** identifiables. Si elles divergent, le dire sur la slide ou choisir l'option qui marche à coup sûr.
+6. Créditer : « Carte : Rockstar Games · gtadb.org (CC BY 4.0) » (déjà sur chaque carte) et « Images : Rockstar Games ».
+7. Un guide pratique est **complet dans un seul post**. On ne coupe jamais une réponse en « partie 1/2 ».
+
+## Choisir le sujet (ce qui marche)
+
+- Priorité aux **secrets ou objets rares qui viennent de sortir** (moins de 7 jours) et qui décollent : vidéos YouTube récentes avec beaucoup de vues, articles RockstarINTEL, GTABase, Forbes, GamingBible, Reddit.
+- Sinon, une **recherche fréquente** des joueurs : « où trouver… », « comment avoir… », « comment débloquer… ».
+- Toujours du concret : où (carte), comment (étapes), combien (argent, récompense).
+
+## Format du carrousel
+
+- 1080×1920, de 8 à 23 slides. Zone utile : y de 300 à 1400, x de 70 à 910. En haut, TikTok coupe 231 px ; en bas, à partir de y = 1690 ; à droite, les boutons couvrent x 925 à 1080 pour y 1170 à 1690.
+- Slide 1 = **accroche** : chiffre ou gain (« 67 200 $ »), ou question. Jamais une simple page de titre.
+- Une **carte précise par lieu cité** (outil `carte_radar.py`, avec la mini-carte de Leonida).
+- Dernière slide : un mot-clé à commenter (« Commente 7304… ») et « ABONNE-TOI : 2 GUIDES PAR JOUR ».
+- Vérifier `_controle.jpg` (zones rouges = coupées par TikTok) avant d'envoyer.
+
+## Référencement (SEO TikTok)
+
+- Titre TikTok = la phrase exacte que tapent les joueurs (« Où trouver un hélicoptère dans GTA 6 »).
+- Le mot-clé principal apparaît sur la slide 1 et dans la 1re phrase de la légende.
+- Légende : promesse, « Enregistre le post 📌 », mot-clé à commenter, crédits, 5 hashtags (#gta6 #gtavi + 2 du sujet + #gamekitradar).
+
+## Test A/B des couvertures
+
+Alterner deux styles de slide 1 : **A = gain chiffré** (« 67 200 $ À LA CLÉ »), **B = question** (« TU L'AS TROUVÉE ? »). Noter le style dans `tests.md` (date, sujet, style). La revue du lundi compare vues et taux de visionnage complet.
+
+## Créneaux
+
+12 h et 14 h, heure de Martinique (17 h et 19 h à Paris). Le sujet le plus chaud passe au premier créneau libre, quitte à décaler un sujet intemporel.
+
+## Outils (dans `outils/`)
+
+```bash
+bash outils/installer.sh                        # 1 fois par session : données gtadb + dépendances
+export GKR_BASE=$PWD/                           # chemins d'images relatifs à ce dossier
+python3 outils/carte_radar.py carte.json        # carte : {"sortie","zoom":6,"largeur":1080,"hauteur":720,"k_min":1.6,"encart":true,"points":[{"nom","num","xy":[x,y]} ou {"landmark":"Lxxx"}],"textes":[{"t","xy"}],"centre":[x,y]}
+python3 outils/localiser_capture.py capture.jpg 640 360 --controle ctrl.jpg   # capture de la carte du jeu (1280×720) → coordonnées du point (x, y)
+python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/carrousel_tallaloko.json (pages photo ou "carte")
+```
+
+- Coordonnées des lieux : `~/scans/gtadb/map/data/6/landmarks.json` (id → [nom, [x, y], …]). Chercher d'abord par nom.
+- Lieu absent de la base : trouver une vidéo récente qui montre la carte du jeu, capturer l'image (canvas du `<video>` YouTube dans le navigateur), puis `localiser_capture.py`. Confiance « faible » : refaire avec une autre image, ou une vue moins zoomée.
+- Sans photo officielle disponible : fond radar sombre automatique (omettre `image`). Pour la couverture, utiliser une carte 1080×1920 du lieu principal.
+- Héberger les images validées : `images/<sujet>-vN/01.jpg…`, puis les URL `raw.githubusercontent.com/LYS-sas/gamekit-radar-media/<commit>/…` dans Metricool (blogId 8324409, fuseau America/Martinique, TikTok, `autoAddMusic: true`).
