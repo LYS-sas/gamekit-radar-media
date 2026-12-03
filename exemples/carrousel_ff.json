@@ -1,0 +1,70 @@
+{
+ "sortie": "/home/claude/serie/carrousels/ff",
+ "etiquette": "ÉTAPE",
+ "couverture": {
+  "image": "argent/clips/Vice_City_10.jpg",
+  "pos": "40%",
+  "etiquette": "GTA 6 · FAST & FURIOUS",
+  "titre": "La voiture|de Paul Walker",
+  "sous_titre": "+ celle de Dom",
+  "swipe": "2 voitures gratuites : les adresses →"
+ },
+ "pages": [
+  {
+   "carte": "cartes/ff/eclipse.jpg",
+   "image": "argent/clips/Vice_City_03.jpg",
+   "num": "1",
+   "etiquette": "VOITURE 1",
+   "titre": "L'Eclipse de Brian",
+   "texte": "Garage d'une villa blanche, au milieu de Vespucci Island (Rialto Islands). Dans le jeu : la [[Maibatsu '97 Penumbra FF]] verte."
+  },
+  {
+   "num": "1",
+   "etiquette": "COMMENT LA PRENDRE",
+   "titre": "Force|le garage",
+   "texte": "Dispo dès que tu peux explorer librement, aucune mission à faire. Entre par la [[grande porte du garage]], monte et file."
+  },
+  {
+   "num": "!",
+   "etiquette": "EASTER EGG",
+   "couleur": "j",
+   "titre": "N'ouvre pas|le coffre",
+   "texte": "Un serpent t'attend dans le coffre de l'Eclipse : un clin d'œil à [[Toy Story]]. Ouvre-le seulement si tu es prêt."
+  },
+  {
+   "carte": "cartes/ff/charger.jpg",
+   "image": "argent/clips/Port_Gellhorn_06.jpg",
+   "num": "2",
+   "etiquette": "VOITURE 2",
+   "titre": "La Charger de Dom",
+   "texte": "Derrière la maison en bois de Sid Thompson, à Grayson, près de la voie ferrée. Dans le jeu : la [[Bravado DriveShaft Gauntlet]]."
+  },
+  {
+   "num": "2",
+   "etiquette": "COMMENT LA PRENDRE",
+   "titre": "Monte|et pars",
+   "texte": "Rouillée, bleu délavé, énorme compresseur sur le capot. Pas d'alarme : monte et pars. Repeins-la en [[noir]] au Pay 'n' Spray de Grayson."
+  },
+  {
+   "carte": "cartes/ff/moses.jpg",
+   "image": "argent/clips/Moses_artwork.jpg",
+   "num": "3",
+   "etiquette": "POUR LES GARDER",
+   "titre": "Va voir Moses",
+   "texte": "Fais-les immatriculer chez Moses (Watkins Auto Parts, Port Gellhorn), dès la mission « Moses » du chapitre 2. [[La 1re est gratuite]]."
+  },
+  {
+   "num": "✗",
+   "etiquette": "FAUSSE RUMEUR",
+   "couleur": "j",
+   "titre": "La Supra|orange ?",
+   "texte": "Aucun guide ne l'a trouvée dans le jeu. Certains posts appellent l'Eclipse « Supra » : c'est faux, elle est [[verte]]."
+  }
+ ],
+ "fin": {
+  "titre": "Team Brian|ou Team Dom ?",
+  "question": "Laquelle tu vas chercher en premier ? Dis-le en commentaire 👇",
+  "cta": "ABONNE-TOI : 2 GUIDES PAR JOUR",
+  "sources": "Sources : AlcastHQ, Beebom, GTA Boom, Insider Gaming, OfZen (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0). Images : Rockstar Games."
+ }
+}
