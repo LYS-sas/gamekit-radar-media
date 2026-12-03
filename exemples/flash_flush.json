@@ -1,0 +1,33 @@
+{
+ "sortie": "/home/claude/serie/carrousels/flash_flush",
+ "couverture": {
+  "fond_affiche": {
+   "stop": "STOP!",
+   "ligne": "DON'T FLUSH",
+   "hashtag": "#NOFLUSHERS",
+   "qr": "TRUTH"
+  },
+  "tag": "ILLUSTRATION · PAS UNE CAPTURE DU JEU",
+  "pill": "SECRET DU JOUR",
+  "titre": "Bonus caché|aux toilettes",
+  "sous_titre": "Endurance à vie",
+  "swipe": "Où tirer la chasse →"
+ },
+ "info": {
+  "carte": "flash/flush/carte.jpg",
+  "etiquette": "OÙ ALLER",
+  "titre": "Corsair Key",
+  "texte": "Le seul bâtiment, au nord de l'île. Scanne l'affiche avec WAiNK, réponds [[TRUTH]], puis donne le code [[00-00-02]] au Dr Merle au Frank's Waffles. Dispo dès le chapitre 1."
+ },
+ "question": {
+  "titre": "Le Dr Merle|te demande|d'appuyer…",
+  "question": "Sur le bouton de la chasse. Tu fais quoi ? 🚽",
+  "choix": [
+   "A · J'appuie direct",
+   "B · Je sors en courant",
+   "C · Je filme pour TikTok"
+  ],
+  "cta": "ABONNE-TOI : UN SECRET CHAQUE MATIN",
+  "sources": "Sources : GTABase, Dexerto, games.gg, Beebom, theclick (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0). Affiche : illustration, pas une capture du jeu."
+ }
+}

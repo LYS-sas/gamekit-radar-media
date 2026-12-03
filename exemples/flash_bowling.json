@@ -1,0 +1,29 @@
+{
+ "sortie": "/home/claude/serie/carrousels/flash_bowling",
+ "couverture": {
+  "fond": "flash/bowling/couv_carte.jpg",
+  "pill": "CODE DU JOUR #1",
+  "titre": "Le coffre|du bowling",
+  "code_cache": "????",
+  "sous_titre": "Kingpin Bowling",
+  "swipe": "Le code →"
+ },
+ "info": {
+  "carte": "flash/bowling/carte.jpg",
+  "etiquette": "LE CODE",
+  "titre": "0300",
+  "couleur": "j",
+  "texte": "Coffre dans le bureau au fond du bowling, juste à côté du garage de Moses. Tape [[0300]] direct, pas besoin de l'indice. Prends aussi les 3 objets de valeur : succès [[Let's Go Bowling]]."
+ },
+ "question": {
+  "titre": "Ton niveau|au bowling ?",
+  "question": "Sois honnête 👇",
+  "choix": [
+   "A · Strike à chaque lancer",
+   "B · Gouttière à vie",
+   "C · Je viens pour le coffre"
+  ],
+  "cta": "ABONNE-TOI : UN CODE CHAQUE MATIN",
+  "sources": "Sources : ActuGaming, Playnews, Gaming Deputy, games.gg, allthings.how (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0)."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "sortie": "/home/claude/serie/carrousels/flash_cascara",
+ "couverture": {
+  "fond": "flash/cascara/couv_carte.jpg",
+  "pill": "CODE DU JOUR #2",
+  "titre": "Le coffre|du motel",
+  "code_cache": "????",
+  "sous_titre": "Motel La Cascara",
+  "swipe": "Le code →"
+ },
+ "info": {
+  "carte": "flash/cascara/carte.jpg",
+  "etiquette": "LE CODE",
+  "titre": "6969",
+  "couleur": "j",
+  "texte": "Motel en ruine au nord-ouest de Port Gellhorn. Coffre au [[4e étage]], dans la chambre du lieutenant. Le motel est plein de gangsters : monte armé. Dans le coffre : du [[cash]]."
+ },
+ "question": {
+  "titre": "Qui a choisi|ce code ?",
+  "question": "Réponds en commentaire 👇",
+  "choix": [
+   "A · Un stagiaire de Rockstar",
+   "B · Le lieutenant, sûr",
+   "C · Le même que mon cadenas"
+  ],
+  "cta": "ABONNE-TOI : UN CODE CHAQUE MATIN",
+  "sources": "Sources : VGC, Beebom, games.gg, Gaming Deputy, gamingpromax (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0)."
+ }
+}

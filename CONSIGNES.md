@@ -68,3 +68,14 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Lieu absent de la base : trouver une vidéo récente qui montre la carte du jeu, capturer l'image (canvas du `<video>` YouTube dans le navigateur), puis `localiser_capture.py`. Confiance « faible » : refaire avec une autre image, ou une vue moins zoomée.
 - Sans photo officielle disponible : fond radar sombre automatique (omettre `image`). Pour la couverture, utiliser une carte 1080×1920 du lieu principal.
 - Héberger les images validées : `images/<sujet>-vN/01.jpg…`, puis les URL `raw.githubusercontent.com/LYS-sas/gamekit-radar-media/<commit>/…` dans Metricool (blogId 8324409, fuseau America/Martinique, TikTok, `autoAddMusic: true`).
+
+
+## Test « 3 posts par jour » (7 au 13 décembre 2026, accord de Yohann du 3 déc.)
+- Créneaux TikTok : **10 h = post flash** (publication automatique, musique au hasard), 12 h et 18 h = guides (publication manuelle avec son tendance).
+- Format flash : `outils/carrousel_flash.py`, 3 slides : 1) accroche drôle + objet ou code caché « ? ? ? ? », 2) l'info + la carte précise, 3) une question à choix A/B/C drôle pour faire commenter + « abonne-toi ». Exemples : `exemples/flash_*.json`.
+- Humour : clin d'œil gaming, autodérision, jamais de moquerie sur un groupe, rien de sexuel explicite ; l'humour sert la question en commentaire.
+- Séries : « CODE DU JOUR #n » (codes de coffres), « SECRET DU JOUR ».
+- Programmés le 3 déc. : 7 déc. The Final Flush (toilettes de Corsair Key, endurance), 8 déc. code du bowling 0300, 9 déc. code du motel La Cascara 6969.
+- 10 au 13 déc. : la veille du soir prépare le flash du lendemain avec la nouveauté la plus fraîche (sinon : Black Eagle 789987/031462 → Kalinga .50, Janjak's Garage 4444, Marbelle Hotel 955214), l'envoie à Yohann et le programme à 10 h. Elle peut remplacer un flash déjà programmé si une info plus chaude sort.
+- Règle de décision (revue du 14 déc.) : on garde 3 posts/jour si les vues totales par jour montent et que les posts de 12 h et 18 h ne perdent pas plus de 30 %.
+- Correction : The Final Flush démarre à Corsair Key (toilettes, nord de l'île), pas à Rushwood Logging.
