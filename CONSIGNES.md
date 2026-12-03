@@ -12,6 +12,17 @@ Compte TikTok @gamekitradar (GTA 6, public francophone : France 66 %, Martinique
 6. Créditer : « Carte : Rockstar Games · gtadb.org (CC BY 4.0) » (déjà sur chaque carte) et « Images : Rockstar Games ».
 7. Un guide pratique est **complet dans un seul post**. On ne coupe jamais une réponse en « partie 1/2 ».
 
+## Images autorisées (décembre 2026)
+
+1. **gtadb.org** : captures du jeu des lieux (`map/photos/6/Lxxx,ig.jpg`, souvent en 4K). Réutilisation autorisée, crédit « gtadb.org ». Ne jamais prendre les `,rl.jpg` (photos réelles de tiers).
+2. **Images officielles Rockstar** (captures, trailers, artworks). Crédit « Images : Rockstar Games ».
+3. **Vidéos YouTube sous licence Creative Commons** (filtre de recherche `sp=EgIwAQ%253D%253D`), seulement si c'est le gameplay du créateur lui-même. Refuser les copies d'autres sites ou créateurs (ex. « How to Everything », qui filme le site PowerPyx). Crédit « Images : <chaîne> (YouTube, CC BY) ».
+4. **Objets sans image libre** : illustration néon faite par l'IA, marquée « ILLUSTRATION » sur l'image et créditée « Illustrations : GAMEKIT RADAR (IA) ». Jamais une fausse capture du jeu.
+
+## Ce que montrent les concurrents (2 déc. 2026)
+
+Des comptes de 127 à 3 000 abonnés font de 140 000 à 1,7 million de vues : la taille du compte ne compte pas. Ce qui marche : argent caché, objets rares, voitures de film, mécaniques cachées ; couverture avec l'objet en grand et un gain chiffré ; peu de texte par slide ; musique connue ; une vraie question en commentaire (« Tu en connaissais combien ? »).
+
 ## Choisir le sujet (ce qui marche)
 
 - Priorité aux **secrets ou objets rares qui viennent de sortir** (moins de 7 jours) et qui décollent : vidéos YouTube récentes avec beaucoup de vues, articles RockstarINTEL, GTABase, Forbes, GamingBible, Reddit.
