@@ -1,0 +1,55 @@
+{
+ "sortie": "/home/claude/serie/carrousels/flamants",
+ "etiquette": "ÉTAPE",
+ "couverture": {
+  "image": "flamants/clips/flamant_couv.jpg",
+  "pos": "50%",
+  "etiquette": "GTA 6 · ARGENT CACHÉ",
+  "titre": "Ce flamant|rose cache|de l'argent",
+  "sous_titre": "Il y en a 125",
+  "swipe": "Comment les repérer →"
+ },
+ "pages": [
+  {
+   "image": "flamants/clips/flamant_bec.jpg",
+   "pos": "50%",
+   "num": "1",
+   "etiquette": "LE DÉTAIL",
+   "titre": "Regarde|le bec",
+   "texte": "Bec [[noir et blanc]] : il cache un colis. Bec noir et jaune : simple déco, tirer dessus ne sert à rien."
+  },
+  {
+   "num": "2",
+   "etiquette": "ÉTAPE 2",
+   "titre": "Casse-le",
+   "texte": "Tire ou frappe le corps : il se casse et un colis tombe. Ramasse-le et revends-le à un receleur contre du [[cash]]."
+  },
+  {
+   "carte": "cartes/flamants/belpoint.jpg",
+   "image": "tresors/clips/Keys_01.jpg",
+   "num": "3",
+   "etiquette": "OÙ COMMENCER",
+   "titre": "Belpoint : 6 d'un coup",
+   "texte": "Pointe sud-est de l'île, autour des maisons où des flamants brûlent et sur le ponton. Les autres : jardins, pontons, plages."
+  },
+  {
+   "num": "50",
+   "etiquette": "BONUS",
+   "couleur": "j",
+   "titre": "À 50 : un|véhicule caché",
+   "texte": "Casse-en 50 et tu débloques un code pour faire apparaître un [[flamant gonflable]], un vrai véhicule."
+  },
+  {
+   "num": "100",
+   "etiquette": "POUR LE 100 %",
+   "titre": "100|sur 125",
+   "texte": "Il en faut 100 pour le 100 %. Ton total : Progression > Collections > Exploration. Dispo dès le début, aucun n'est ratable."
+  }
+ ],
+ "fin": {
+  "titre": "Tu en as|cassé combien ?",
+  "question": "Dis ton score en commentaire 👇",
+  "cta": "ABONNE-TOI : 2 GUIDES PAR JOUR",
+  "sources": "Sources : bo3.gg, GMTreks, GTA6Bugs, Duuro, Vice City DB (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0). Illustrations : GAMEKIT RADAR (IA)."
+ }
+}
