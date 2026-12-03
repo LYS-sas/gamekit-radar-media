@@ -145,6 +145,16 @@ def rendre(cfg):
         for ox_, oy_ in ((-2, 0), (2, 0), (0, -2), (0, 2)):
             d.text((qx - tw / 2 + ox_, qy - 18 + oy_), tx["t"], font=ft, fill=(7, 11, 20, 150))
         d.text((qx - tw / 2, qy - 18), tx["t"], font=ft, fill=(255, 255, 255, 235))
+    # zones approximatives : cercle en pointillé, rayon en mètres ({"xy": [x, y], "rayon": 150})
+    for zn in cfg.get("zones", []):
+        qx, qy = vers_pixels(*zn["xy"], z)
+        qx, qy = (qx - (cx - sw / 2)) / k, (qy - (cy - sh / 2)) / k
+        rr = zn["rayon"] * echelle(z) / k
+        d.ellipse((qx - rr, qy - rr, qx + rr, qy + rr), fill=(255, 214, 0, 45))
+        n = max(24, int(2 * math.pi * rr / 22))
+        for j in range(0, n, 2):
+            a0, a1 = 2 * math.pi * j / n, 2 * math.pi * (j + 1) / n
+            d.line([(qx + rr * math.cos(a0), qy + rr * math.sin(a0)), (qx + rr * math.cos(a1), qy + rr * math.sin(a1))], fill=(255, 214, 0, 255), width=6)
     fn = police(ANTON, 46)
     fl = police(FONT, 30, "ExtraBold")
     poses = []

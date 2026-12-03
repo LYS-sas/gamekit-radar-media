@@ -1,0 +1,6 @@
+{"zoom": 5, "largeur": 1080, "hauteur": 720, "k_min": 1.0, "encart": true, "encart_pos": [886, 24], "encart_largeur": 170,
+ "centre": [-3250, 4180],
+ "zones": [{"xy": [-3420, 4200], "rayon": 170}],
+ "points": [{"nom": "Arbre de l'amour (zone)", "num": "1", "xy": [-3420, 4200]}],
+ "textes": [{"t": "Ambrosia", "xy": [-3000, 4050]}, {"t": "Champs", "xy": [-3620, 4380]}],
+ "sortie": "/home/claude/serie/cartes/lucia/arbre.jpg"}
