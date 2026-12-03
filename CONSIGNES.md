@@ -17,7 +17,7 @@ Compte TikTok @gamekitradar (GTA 6, public francophone : France 66 %, Martinique
 1. **gtadb.org** : captures du jeu des lieux (`map/photos/6/Lxxx,ig.jpg`, souvent en 4K). Réutilisation autorisée, crédit « gtadb.org ». Ne jamais prendre les `,rl.jpg` (photos réelles de tiers).
 2. **Images officielles Rockstar** (captures, trailers, artworks). Crédit « Images : Rockstar Games ».
 3. **Vidéos YouTube sous licence Creative Commons** (filtre de recherche `sp=EgIwAQ%253D%253D`), seulement si c'est le gameplay du créateur lui-même. Refuser les copies d'autres sites ou créateurs (ex. « How to Everything », qui filme le site PowerPyx). Crédit « Images : <chaîne> (YouTube, CC BY) ».
-4. **Objets sans image libre** : illustration néon faite par l'IA, marquée « ILLUSTRATION » sur l'image et créditée « Illustrations : GAMEKIT RADAR (IA) ». Jamais une fausse capture du jeu.
+4. **Images IA réalistes** (décision de Yohann, 2 déc.) : reproduire au plus près l'objet ou le lieu, avec le bandeau « IMAGE IA · PAS UNE CAPTURE DU JEU » sur chaque image, la mention dans la légende et sur la dernière slide. Jamais Jason, Lucia, un logo GTA/Rockstar ou l'interface du jeu. Vérifier que l'image respecte le texte (ex. bec noir et blanc des flamants, pas jaune). Outil : Canva generate-image (9:16), puis design + export PNG 1080×1920 (le design consomme des crédits IA Canva).
 
 ## Ce que montrent les concurrents (2 déc. 2026)
 
