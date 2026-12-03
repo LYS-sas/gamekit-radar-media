@@ -1,0 +1,20 @@
+{"sortie": "/home/claude/serie/carrousels/lucia", "etiquette": "ÉTAPE",
+ "couverture": {"image": "lucia/img/LC01.jpg", "pos": "50%", "etiquette": "GTA 6 · COUPLE", "titre": "Lucia te fait|la tête ?", "sous_titre": "Remonte à 4/4", "swipe": "Le guide pour sauver ton couple →"},
+ "pages": [
+  {"num": "1", "etiquette": "D'ABORD", "titre": "Vérifie|ton niveau", "image": "lucia/img/JL13.jpg", "pos": "50%",
+   "texte": "Maintiens [[droite sur la croix]] : le menu du couple s'ouvre. Il y a [[4 niveaux]], le max c'est 4/4. Un cœur s'affiche à chaque geste qui compte."},
+  {"num": "2", "etiquette": "RÈGLE N°1", "titre": "Réponds|à ses SMS", "image": "lucia/img/JL03.jpg", "pos": "50%",
+   "texte": "Un SMS ou un appel ignoré, et la jauge [[baisse]]. Réponds toujours, et quand vous êtes séparés, appelle-la toi-même."},
+  {"num": "3", "etiquette": "LES PETITS GESTES", "titre": "Main, bisou,|cadeau", "image": "lucia/img/JL14.jpg", "pos": "50%",
+   "texte": "Tiens-lui la main en marchant ([[R2]] / [[RT]]), embrasse-la en rentrant, offre-lui un verre ou des fringues, complimente sa nouvelle tenue."},
+  {"num": "4", "etiquette": "LE PLUS EFFICACE", "titre": "Sortez|ensemble", "image": "lucia/img/LC06.jpg", "pos": "50%",
+   "texte": "Menu du couple, puis [[Triangle]] / [[Y]] pour l'inviter. Minigolf, danse, plongée, salle de sport : chaque sortie fait grimper la jauge."},
+  {"num": "5", "etiquette": "BONUS CASH", "titre": "Braquez|à deux", "image": "lucia/img/JL15.jpg", "pos": "50%",
+   "texte": "Braquer une supérette ou une banque ensemble fait monter la relation [[et]] rapporte du cash. Le couple qui braque ensemble reste ensemble."},
+  {"num": "6", "etiquette": "LE PIÈGE", "titre": "Joue aussi|Lucia", "image": "lucia/img/LC09.jpg", "pos": "50%",
+   "texte": "Si seul Jason fait des efforts, la relation [[bloque avant 4/4]]. Passe sur Lucia pour répondre à ses messages et lancer des sorties."},
+  {"num": "7", "etiquette": "À ÉVITER", "titre": "Ce qui fait|chuter", "image": "lucia/img/JL01.jpg", "pos": "50%",
+   "texte": "L'ignorer longtemps, rater une mission à deux, faire un choix qu'elle n'aime pas… et la renverser en voiture. Oui, ça compte 😅"}
+ ],
+ "fin": {"titre": "Ton couple|est à combien ?", "question": "1, 2, 3 ou 4 sur 4 ? Avoue en commentaire 👇", "cta": "ABONNE-TOI : 3 POSTS PAR JOUR",
+   "sources": "Sources : VGC, Dexerto, KeenGamer, PC Gamer, GamesFuze, Gameblog (déc. 2026).|Images : Rockstar Games (captures officielles)."}}
