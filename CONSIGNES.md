@@ -87,3 +87,10 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Paliers de revenus : Creator Rewards TikTok (France) = 10 000 abonnés, 100 000 vues sur 30 jours, vidéos de plus d'une minute ; les carrousels photo ne rapportent rien directement → les carrousels servent à faire grandir le compte, et vers 5 000 abonnés on transforme les meilleurs en vidéos de plus d'une minute. Republier les mêmes contenus sur YouTube Shorts et Instagram dès que Yohann a créé les comptes. Affiliation Instant Gaming peu intéressante (3 % crédités en bons d'achat sur le site).
 
 - Mention IA (décision de Yohann, 3 déc. 18 h 27) : **plus de bandeau sur les images**. La mention « ⚠️ … images générées par IA, pas des captures du jeu » va **seulement sur la dernière slide** (champ `fin.mention` de carrousel_image.py, sous le bouton abonne-toi). Toujours activer « Contenu généré par l'IA » dans TikTok (manuel) ; la légende peut garder une ligne courte.
+
+## Quota Metricool gratuit (constaté le 3 déc. 2026, 18 h 40)
+- Forfait gratuit = **20 publications par mois** ; compteur à 13/20 le 3 déc. au soir. Choix de Yohann (« Le 2 ») : on reste gratuit.
+- Dans Metricool on ne garde que les posts **automatiques** GTA (ven. 10 h bowling, 12 h voitures en or, 16 h Lucia ; sam. 10 h Cascara, 12 h ouragans, 18 h Scarface ; dim. 10 h Marbelle) → le compteur arrive à 20 dimanche.
+- Les posts **manuels** (Paul Walker ven. 18 h, crabe dim. 12 h, Le Déclic ven./sam. 15 h et 15 h 10) ont été retirés de Metricool : Yohann les publie directement depuis TikTok/Instagram avec le kit `kit/2026-12-04/` (page artifact « Kit de publication »).
+- Le compteur n'a pas bougé après le post manuel des flamants (18 h 37) : les posts manuels (notification) ne comptent peut-être pas. À vérifier avant de conclure.
+- **Jusqu'au 1er janvier : ne plus rien programmer de nouveau dans Metricool.** La veille livre un kit manuel (images + légende prête à copier + rappel sur le téléphone) au lieu de programmer.
