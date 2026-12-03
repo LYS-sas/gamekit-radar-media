@@ -27,6 +27,7 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:M,sans-serif;color:#
 .d b{color:#FFD600;font-weight:900}
 .sw{margin-top:26px;font-weight:800;font-size:36px}
 .pg{position:absolute;right:170px;bottom:468px;font-weight:800;font-size:26px;color:rgba(255,255,255,.8)}
+.mention{margin-top:34px;font-weight:700;font-size:26px;color:rgba(255,255,255,.88);line-height:1.3}
 .src{position:absolute;left:70px;right:170px;bottom:468px;font-weight:600;font-size:21px;color:rgba(255,255,255,.6);line-height:1.3}
 .cmap{position:absolute;left:0;right:0;top:240px;border-top:5px solid #00F5FF;border-bottom:5px solid #00F5FF;overflow:hidden;background:#070b14}
 .cmap img{display:block;width:1080px;height:100%;object-fit:cover}
@@ -101,7 +102,7 @@ def rendre(cfg):
             continue
         pages[f"{k:02d}"] = doc(f'<div class="bg" style="background-image:url({img(p.get("image"),f"i{k:02d}")});background-position:{p.get("pos","50%")} 50%"></div><div class="v"></div><div class="blk"><div class="rg"><div class="nb">{e(num)}</div><span class="pl">{e(p.get("etiquette", cfg["etiquette"] + " " + num))}</span></div>{titre(p["titre"], p.get("couleur",""))}<div class="d">{e(p["texte"])}</div></div><div class="pg">{k}/{n}</div>')
     f = cfg["fin"]
-    pages[f"{n:02d}"] = doc(f'<div class="bg" style="background-image:url(i01.jpg);background-position:{c.get("pos","50%")} 50%;filter:blur(24px) brightness(.3);transform:scale(1.15)"></div><div class="fin" style="top:{f.get("top",420)}px;--ft:{f.get("taille",112)}px"><img src="logo.png">{titre(f["titre"])}<div class="q">{e(f["question"])}</div><div class="cta">{e(f.get("cta","ABONNE-TOI POUR LA SUITE"))}</div></div><div class="src">{e(f["sources"]).replace("|","<br>")}</div>')
+    pages[f"{n:02d}"] = doc(f'<div class="bg" style="background-image:url(i01.jpg);background-position:{c.get("pos","50%")} 50%;filter:blur(24px) brightness(.3);transform:scale(1.15)"></div><div class="fin" style="top:{f.get("top",420)}px;--ft:{f.get("taille",112)}px"><img src="logo.png">{titre(f["titre"])}<div class="q">{e(f["question"])}</div><div class="cta">{e(f.get("cta","ABONNE-TOI POUR LA SUITE"))}</div>' + (f'<div class="mention">{e(f["mention"])}</div>' if f.get("mention") else "") + f'</div><div class="src">{e(f["sources"]).replace("|","<br>")}</div>')
     for nom, h in pages.items():
         fp = f"{out}/{nom}.html"; open(fp, "w", encoding="utf-8").write(h)
         subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1", "--window-size=1080,1920", f"--screenshot={out}/{nom}.png", "file://" + fp], capture_output=True, timeout=90)
