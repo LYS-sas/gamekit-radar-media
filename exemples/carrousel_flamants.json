@@ -35,23 +35,31 @@
    "texte": "Pointe sud-est de l'île, autour des maisons où des flamants brûlent et sur le ponton. Les autres : jardins, pontons, plages."
   },
   {
+   "plein": "flamants/carte125/carte125.jpg",
+   "etiquette": "TOUS LES SPOTS",
+   "titre": "La carte des 125",
+   "encadre": "Le chiffre = flamants|dans la zone.|Il en faut [[100]]|pour le 100 %.|Ton total :|Progression >|Collections.",
+   "encadre_pos": [
+    650,
+    1318,
+    262
+   ],
+   "encadre_taille": 27
+  },
+  {
    "num": "50",
    "etiquette": "BONUS",
    "couleur": "j",
    "titre": "À 50 : un|véhicule caché",
-   "texte": "Casse-en 50 et tu débloques un code pour faire apparaître un [[flamant gonflable]], un vrai véhicule."
-  },
-  {
-   "num": "100",
-   "etiquette": "POUR LE 100 %",
-   "titre": "100|sur 125",
-   "texte": "Il en faut 100 pour le 100 %. Ton total : Progression > Collections > Exploration. Dispo dès le début, aucun n'est ratable."
+   "texte": "Casses-en 50 et tu débloques un code pour faire apparaître un [[flamant gonflable]], un vrai véhicule.",
+   "image": "flamants/rockstar/cal_flamant_9x16.jpg",
+   "pos": "50%"
   }
  ],
  "fin": {
   "titre": "Tu en as|cassé combien ?",
   "question": "Dis ton score en commentaire 👇",
   "cta": "ABONNE-TOI : 2 GUIDES PAR JOUR",
-  "sources": "Sources : bo3.gg, GMTreks, GTA6Bugs, Duuro, Vice City DB (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0). Images générées par IA : ce ne sont pas des captures du jeu."
+  "sources": "Sources : PowerPyx, GTABase, bo3.gg, GMTreks, GTA6Bugs, Duuro (déc. 2026).|Cartes : Rockstar Games · gtadb.org (CC BY 4.0). Flamant gonflable : image officielle Rockstar Games. Couverture et étapes 1-2 : images générées par IA, pas des captures du jeu."
  }
 }

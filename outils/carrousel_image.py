@@ -79,6 +79,18 @@ def rendre(cfg):
     pages["01"] = doc(f'<div class="bg" style="background-image:url({img(c.get("image"),"i01")});background-position:{c.get("pos","50%")} 50%"></div><div class="v"></div><div class="blk">{mk}<div class="rg"><span class="pl">{e(c["etiquette"])}</span></div>{titre(c["titre"],"c")}{titre(c["sous_titre"],"j") if c.get("sous_titre") else ""}<div class="sw">{e(c.get("swipe","Fais défiler pour les découvrir →"))}</div></div><div class="pg">1/{n}</div>')
     for k, p in enumerate(cfg["pages"], 2):
         num = p.get("num", str(k - 1))
+        if p.get("plein"):  # image pleine page déjà composée (ex. carte complète), titre en haut, encadré optionnel
+            shutil.copy(chemin(p["plein"]), f"{out}/c{k:02d}.jpg")
+            rg = f'<div class="rg"><span class="pl">{e(p.get("etiquette", cfg["etiquette"]))}</span></div>'
+            t1 = f'<div class="t1 {p.get("couleur","")}"><span>{e(p["titre"].replace("|", " "))}</span></div>'
+            enc = ""
+            if p.get("encadre"):
+                x, y, w = p["encadre_pos"]
+                enc = (f'<div class="d2" style="position:absolute;left:{x}px;top:{y}px;width:{w}px;margin:0;'
+                       f'font-size:{p.get("encadre_taille", 28)}px">{e(p["encadre"]).replace("|", "<br>")}</div>')
+            pages[f"{k:02d}"] = doc(f'<div class="bg" style="background-image:url(c{k:02d}.jpg);background-position:50% 50%"></div>'
+                                    f'<div class="blk2" style="top:{p.get("haut", 250)}px">{rg}{t1}</div>{enc}')
+            continue
         if p.get("carte"):
             ch = p.get("carte_h", 720)
             shutil.copy(chemin(p["carte"]), f"{out}/c{k:02d}.jpg")
