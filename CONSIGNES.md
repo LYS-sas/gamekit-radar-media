@@ -19,6 +19,9 @@ Compte TikTok @gamekitradar (GTA 6, public francophone : France 66 %, Martinique
 3. **Vidéos YouTube sous licence Creative Commons** (filtre de recherche `sp=EgIwAQ%253D%253D`), seulement si c'est le gameplay du créateur lui-même. Refuser les copies d'autres sites ou créateurs (ex. « How to Everything », qui filme le site PowerPyx). Crédit « Images : <chaîne> (YouTube, CC BY) ».
 4. **Images IA réalistes** (décision de Yohann, 2 déc.) : reproduire au plus près l'objet ou le lieu, avec le bandeau « IMAGE IA · PAS UNE CAPTURE DU JEU » sur chaque image, la mention dans la légende et sur la dernière slide. Jamais Jason, Lucia, un logo GTA/Rockstar ou l'interface du jeu. Vérifier que l'image respecte le texte (ex. bec noir et blanc des flamants, pas jaune). Outil : Canva generate-image (9:16), puis design + export PNG 1080×1920 (le design consomme des crédits IA Canva).
 
+- Quota IA Canva épuisé le 3 déc. (generate-image et create-design) : en attendant, chercher d'abord une image officielle Rockstar qui montre l'objet (page rockstargames.com/VI/media/screenshots, téléchargée via le navigateur intégré), avec le bandeau « IMAGE OFFICIELLE · ROCKSTAR GAMES ».
+- Carte « toutes les positions » d'une collection : bulles par zone (nombre par quartier), positions tirées de gtadb ; ne jamais recopier la carte ou les données d'un site « tous droits réservés » (GTABase). Exemple : exemples/carte125/.
+
 ## Ce que montrent les concurrents (2 déc. 2026)
 
 Des comptes de 127 à 3 000 abonnés font de 140 000 à 1,7 million de vues : la taille du compte ne compte pas. Ce qui marche : argent caché, objets rares, voitures de film, mécaniques cachées ; couverture avec l'objet en grand et un gain chiffré ; peu de texte par slide ; musique connue ; une vraie question en commentaire (« Tu en connaissais combien ? »).
