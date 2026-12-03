@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import carrousel_image as ci
 
 CSS = ci.CSS + """
-.sombre{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,20,.55) 0%,rgba(7,11,20,.35) 30%,rgba(7,11,20,.8) 55%,rgba(7,11,20,.97) 75%,#070b14 100%)}
+.sombre{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,20,.3) 0%,rgba(7,11,20,.15) 30%,rgba(7,11,20,.8) 55%,rgba(7,11,20,.97) 75%,#070b14 100%)}
 .pad{display:inline-flex;gap:14px;margin:6px 0 4px;padding:16px 22px;background:#05080f;border:5px solid #00F5FF;border-radius:22px;box-shadow:0 0 34px rgba(0,245,255,.45)}
 .pad span{width:92px;height:118px;border-radius:12px;background:#0d1626;display:flex;align-items:center;justify-content:center;font-family:A;font-size:92px;color:#00F5FF;text-shadow:0 0 18px rgba(0,245,255,.8)}
 .tagv{position:absolute;left:560px;top:290px;max-width:340px;line-height:1.3;background:#070b14;color:#fff;font-weight:600;font-size:24px;padding:6px 12px;border-radius:10px;letter-spacing:.02em}

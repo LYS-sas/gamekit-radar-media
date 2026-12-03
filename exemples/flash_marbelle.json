@@ -1,0 +1,30 @@
+{
+ "sortie": "/home/claude/serie/carrousels/flash_marbelle",
+ "couverture": {
+  "fond": "flash/marbelle/couv_photo.jpg",
+  "tag": "PHOTO DU JEU · GTADB.ORG",
+  "pill": "SECRET DU JOUR",
+  "titre": "L'hôtel hanté|de Vice City",
+  "code_cache": "??????",
+  "sous_titre": "Marbelle Hotel",
+  "swipe": "Le code →"
+ },
+ "info": {
+  "carte": "flash/marbelle/carte.jpg",
+  "etiquette": "LE CODE",
+  "titre": "955214",
+  "couleur": "j",
+  "texte": "Hôtel abandonné au sud de Crosstown, collé à l'autoroute. Monte à l'étage : brouillard façon [[Silent Hill]] sur la ville. Le coffre est dans le bureau du rez-de-chaussée. Dedans : une [[montre de collection]] et du cash."
+ },
+ "question": {
+  "titre": "Tu entres|seul ?",
+  "question": "Brouillard, lumières qui clignotent, symboles sur les murs… 👻",
+  "choix": [
+   "A · Oui, même pas peur",
+   "B · J'envoie un pote devant",
+   "C · Je tape le code et je fuis"
+  ],
+  "cta": "ABONNE-TOI : UN SECRET CHAQUE MATIN",
+  "sources": "Sources : VGC, Beebom, Playnews, games.gg, ofzenandcomputing (déc. 2026).|Photo et carte : Rockstar Games · gtadb.org (CC BY 4.0)."
+ }
+}
