@@ -76,9 +76,11 @@
   }
  ],
  "fin": {
-  "titre": "Es-tu le|partenaire idéal ?",
-  "question": "😆 Ton couple est à combien sur 4 ? Avoue en commentaire 👇",
+  "titre": "Es-tu le|partenaire|idéal ? 😆",
+  "question": "Ton couple est à combien sur 4 ? Avoue en commentaire 👇",
   "cta": "ABONNE-TOI : 3 POSTS PAR JOUR",
-  "sources": "Sources : VGC, Dexerto, KeenGamer, PC Gamer, AltChar, Gamers Heroes, GamesFuze (déc. 2026).|Images : Rockstar Games (captures officielles). Carte : gtadb.org (CC BY 4.0), zone approximative."
+  "sources": "Sources : VGC, Dexerto, KeenGamer, PC Gamer, AltChar, Gamers Heroes, GamesFuze (déc. 2026).|Images : Rockstar Games (captures officielles). Carte : gtadb.org (CC BY 4.0), zone approximative.",
+  "top": 300,
+  "taille": 104
  }
 }

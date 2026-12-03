@@ -39,7 +39,7 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:M,sans-serif;color:#
 .d2 b{color:#FFD600;font-weight:900}
 .fin{position:absolute;left:70px;right:170px;top:420px;text-align:center}
 .fin img{width:210px;height:210px}
-.fin .t{margin-top:40px;font-size:112px}
+.fin .t{margin-top:40px;font-size:var(--ft,112px)}
 .fin .q{margin-top:30px;font-weight:800;font-size:46px}
 .fin .cta{display:inline-block;margin-top:40px;border:5px solid #00F5FF;color:#00F5FF;font-weight:900;font-size:34px;padding:14px 28px;border-radius:14px}
 """
@@ -101,7 +101,7 @@ def rendre(cfg):
             continue
         pages[f"{k:02d}"] = doc(f'<div class="bg" style="background-image:url({img(p.get("image"),f"i{k:02d}")});background-position:{p.get("pos","50%")} 50%"></div><div class="v"></div><div class="blk"><div class="rg"><div class="nb">{e(num)}</div><span class="pl">{e(p.get("etiquette", cfg["etiquette"] + " " + num))}</span></div>{titre(p["titre"], p.get("couleur",""))}<div class="d">{e(p["texte"])}</div></div><div class="pg">{k}/{n}</div>')
     f = cfg["fin"]
-    pages[f"{n:02d}"] = doc(f'<div class="bg" style="background-image:url(i01.jpg);background-position:{c.get("pos","50%")} 50%;filter:blur(24px) brightness(.3);transform:scale(1.15)"></div><div class="fin"><img src="logo.png">{titre(f["titre"])}<div class="q">{e(f["question"])}</div><div class="cta">{e(f.get("cta","ABONNE-TOI POUR LA SUITE"))}</div></div><div class="src">{e(f["sources"]).replace("|","<br>")}</div>')
+    pages[f"{n:02d}"] = doc(f'<div class="bg" style="background-image:url(i01.jpg);background-position:{c.get("pos","50%")} 50%;filter:blur(24px) brightness(.3);transform:scale(1.15)"></div><div class="fin" style="top:{f.get("top",420)}px;--ft:{f.get("taille",112)}px"><img src="logo.png">{titre(f["titre"])}<div class="q">{e(f["question"])}</div><div class="cta">{e(f.get("cta","ABONNE-TOI POUR LA SUITE"))}</div></div><div class="src">{e(f["sources"]).replace("|","<br>")}</div>')
     for nom, h in pages.items():
         fp = f"{out}/{nom}.html"; open(fp, "w", encoding="utf-8").write(h)
         subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1", "--window-size=1080,1920", f"--screenshot={out}/{nom}.png", "file://" + fp], capture_output=True, timeout=90)
