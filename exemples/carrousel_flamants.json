@@ -2,7 +2,7 @@
  "sortie": "/home/claude/serie/carrousels/flamants",
  "etiquette": "ÉTAPE",
  "couverture": {
-  "image": "flamants/clips/flamant_couv.jpg",
+  "image": "flamants/clips/reel_couv.jpg",
   "pos": "50%",
   "etiquette": "GTA 6 · ARGENT CACHÉ",
   "titre": "Ce flamant|rose cache|de l'argent",
@@ -11,7 +11,7 @@
  },
  "pages": [
   {
-   "image": "flamants/clips/flamant_bec.jpg",
+   "image": "flamants/clips/reel_bec.jpg",
    "pos": "50%",
    "num": "1",
    "etiquette": "LE DÉTAIL",
@@ -22,7 +22,9 @@
    "num": "2",
    "etiquette": "ÉTAPE 2",
    "titre": "Casse-le",
-   "texte": "Tire ou frappe le corps : il se casse et un colis tombe. Ramasse-le et revends-le à un receleur contre du [[cash]]."
+   "texte": "Tire ou frappe le corps : il se casse et un colis tombe. Ramasse-le et revends-le à un receleur contre du [[cash]].",
+   "image": "flamants/clips/reel_casse.jpg",
+   "pos": "50%"
   },
   {
    "carte": "cartes/flamants/belpoint.jpg",
@@ -50,6 +52,6 @@
   "titre": "Tu en as|cassé combien ?",
   "question": "Dis ton score en commentaire 👇",
   "cta": "ABONNE-TOI : 2 GUIDES PAR JOUR",
-  "sources": "Sources : bo3.gg, GMTreks, GTA6Bugs, Duuro, Vice City DB (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0). Illustrations : GAMEKIT RADAR (IA)."
+  "sources": "Sources : bo3.gg, GMTreks, GTA6Bugs, Duuro, Vice City DB (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0). Images générées par IA : ce ne sont pas des captures du jeu."
  }
 }
