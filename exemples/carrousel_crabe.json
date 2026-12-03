@@ -1,0 +1,78 @@
+{
+ "sortie": "/home/claude/serie/carrousels/crabe",
+ "etiquette": "ÉTAPE",
+ "couverture": {
+  "image": "secrets5/clips/Grassrivers_03.jpg",
+  "pos": "32%",
+  "etiquette": "GTA 6 · SECRET",
+  "titre": "Le crabe|géant",
+  "sous_titre": "Les 3 codes pour voler son butin",
+  "swipe": "La carte et les étapes →"
+ },
+ "pages": [
+  {
+   "carte": "cartes/crabe/lieu.jpg",
+   "image": "secrets5/clips/Grassrivers_05.jpg",
+   "num": "1",
+   "etiquette": "LE LIEU",
+   "titre": "Le poste abandonné",
+   "texte": "Dans le marais de Pelican Valley, au nord des Keys. Pas de route : viens en [[bateau rapide]]. Aucune mission à finir avant."
+  },
+  {
+   "num": "2",
+   "etiquette": "ÉTAPE 1",
+   "titre": "Rallume|le courant",
+   "texte": "Fais le tour de la maison principale : boîtier gris sous une fenêtre, à côté d'un tuyau vert. Actionne l'interrupteur, puis entre."
+  },
+  {
+   "num": "3",
+   "etiquette": "ÉTAPE 2",
+   "titre": "Le mot|de passe",
+   "texte": "Dans la chambre, des mots sont gravés au sol. Le seul qui n'est pas barré : [[CLEAVES]]. Tape-le sur l'ordi à côté du coffre."
+  },
+  {
+   "num": "!",
+   "etiquette": "ATTENTION",
+   "couleur": "j",
+   "titre": "Le crabe|attaque",
+   "texte": "En quittant l'ordi, un crabe géant te tombe dessus. Pas de panique : suis les touches à l'écran jusqu'à ce qu'il te lâche."
+  },
+  {
+   "num": "4",
+   "etiquette": "ÉTAPE 3",
+   "titre": "Le code|du coffre",
+   "texte": "L'ordi dit : double le succès. Dans la cabane aux aquariums, le dossier note le spécimen réussi : 0036. Donc 0036 × 2 = [[0072]]."
+  },
+  {
+   "num": "5",
+   "etiquette": "ÉTAPE 4",
+   "titre": "Ouvre|le coffre",
+   "texte": "Tape 0072 sur le coffre de la maison. Prends le cash et lis la note : elle donne le dernier code, [[0212]]."
+  },
+  {
+   "num": "6",
+   "etiquette": "ÉTAPE 5",
+   "titre": "Le hangar|à bateaux",
+   "texte": "Suis la passerelle en bois à travers la mangrove jusqu'au petit hangar au bout. Tape [[0212]] sur le digicode à côté de la porte."
+  },
+  {
+   "num": "$",
+   "etiquette": "LE BUTIN",
+   "couleur": "j",
+   "titre": "10 000 $|+ un SMG",
+   "texte": "La [[Crabshack VF5]], un SMG unique, est par terre près d'un corps. Prends aussi le sac de 10 000 $ : échange-le au point de dépôt indiqué sur ta carte."
+  },
+  {
+   "num": "✓",
+   "etiquette": "RÉCAP",
+   "titre": "Les 3|codes",
+   "texte": "Ordi : [[CLEAVES]] · Coffre : [[0072]] · Hangar : [[0212]]. Pour repartir, prends le jet-ski par la porte côté eau (bouton juste à côté)."
+  }
+ ],
+ "fin": {
+  "titre": "Butin|récupéré ?",
+  "question": "Commente CRABE si tu l'as eu 🦀",
+  "cta": "ABONNE-TOI : 2 GUIDES PAR JOUR",
+  "sources": "Sources : FinalBoss, PlayNews, GameRiv, xboxplay (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0). Images : Rockstar Games."
+ }
+}
