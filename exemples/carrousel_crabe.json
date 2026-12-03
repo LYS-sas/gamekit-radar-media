@@ -2,8 +2,8 @@
  "sortie": "/home/claude/serie/carrousels/crabe",
  "etiquette": "ÉTAPE",
  "couverture": {
-  "image": "secrets5/clips/Grassrivers_03.jpg",
-  "pos": "32%",
+  "image": "ia/crabe_couv.jpg",
+  "pos": "50%",
   "etiquette": "GTA 6 · SECRET",
   "titre": "Le crabe|géant",
   "sous_titre": "Les 3 codes pour voler son butin",
@@ -73,6 +73,6 @@
   "titre": "Du 1er|coup ?",
   "question": "Tu as trouvé les 3 codes sans aide ? Dis-le en commentaire 👇",
   "cta": "ABONNE-TOI : 2 GUIDES PAR JOUR",
-  "sources": "Sources : FinalBoss, PlayNews, GameRiv, xboxplay (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0). Images : Rockstar Games."
+  "sources": "Sources : FinalBoss, PlayNews, GameRiv, xboxplay (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0). Images : Rockstar Games. Couverture : image générée par IA, pas une capture du jeu."
  }
 }
