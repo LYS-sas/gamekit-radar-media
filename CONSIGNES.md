@@ -79,3 +79,9 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - À partir du lun. 7 déc. : la veille du soir prépare le flash du lendemain avec la nouveauté la plus fraîche (sinon : Black Eagle 789987/031462 → Kalinga .50, à localiser précisément près du Griffin Shooting Range ; Janjak's Garage 4444 ; bunker du président porte 010317 / coffre 2975), l'envoie à Yohann et le programme à 10 h. Elle peut remplacer un flash déjà programmé si une info plus chaude sort.
 - Règle de décision (revue du 14 déc.) : on garde 3 posts/jour si les vues totales par jour montent et que les posts de 12 h et 18 h ne perdent pas plus de 30 %.
 - Correction : The Final Flush démarre à Corsair Key (toilettes, nord de l'île), pas à Rushwood Logging.
+
+
+## Priorité et objectif revenus (Yohann, 3 déc. 2026 : « faire de cet actif une source de revenus »)
+- Ordre de priorité des créneaux : 18 h (le meilleur selon Metricool), puis 12 h, puis 10 h et 16 h. Les sujets déjà viraux chez d'autres créateurs (flamants 1,7 M, Paul Walker 776 k, argent/butin, montres) passent en premier et sur 18 h ; les sujets « utiles » mais moins prouvés (ouragans, Scarface) le week-end.
+- Planning remanié le 3 déc. : jeu. 18 h flamants (manuel), ven. 18 h Paul Walker (manuel), sam. 12 h ouragans, sam. 18 h Scarface (auto), dim. 12 h crabe (manuel), dim. 18 h montres.
+- Paliers de revenus : Creator Rewards TikTok (France) = 10 000 abonnés, 100 000 vues sur 30 jours, vidéos de plus d'une minute ; les carrousels photo ne rapportent rien directement → les carrousels servent à faire grandir le compte, et vers 5 000 abonnés on transforme les meilleurs en vidéos de plus d'une minute. Republier les mêmes contenus sur YouTube Shorts et Instagram dès que Yohann a créé les comptes. Affiliation Instant Gaming peu intéressante (3 % crédités en bons d'achat sur le site).
