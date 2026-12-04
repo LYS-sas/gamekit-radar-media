@@ -70,13 +70,13 @@ def rendre(cfg):
         pad = '<div class="pad">' + "".join(f"<span>{e(x)}</span>" for x in c["code_cache"]) + "</div>"
     tag = f'<div class="tagv">{e(c["tag"])}</div>' if c.get("tag") else ""
     p1 = doc(f'{fond}{tag}<div class="blk">{mk}<div class="rg"><span class="pl">{e(c["pill"])}</span></div>{ci.titre(c["titre"], "c")}{pad}'
-             f'{ci.titre(c["sous_titre"], "j") if c.get("sous_titre") else ""}<div class="sw">{e(c.get("swipe", "Fais défiler →"))}</div></div><div class="pg">1/3</div>')
+             f'{ci.titre(c["sous_titre"], "j") if c.get("sous_titre") else ""}<div class="sw">{e(c.get("swipe", "Fais défiler →"))}</div></div><div class="pg">{e(c.get("pg", "1/3"))}</div>')
     # 2. info + carte
     shutil.copy(ch(inf["carte"]), f"{out}/c2.jpg")
     hh = inf.get("carte_h", 720)
     p2 = doc(f'<div class="cmap" style="height:{hh + 10}px"><img src="c2.jpg"></div><div class="blk2" style="top:{240 + hh + 32}px">'
              f'<div class="rg"><span class="pl">{e(inf["etiquette"])}</span></div><div class="t1 {inf.get("couleur", "")}"><span>{e(inf["titre"])}</span></div>'
-             f'<div class="d2">{e(inf["texte"])}</div></div><div class="pg">2/3</div>')
+             f'<div class="d2">{e(inf["texte"])}</div></div><div class="pg">{e(inf.get("pg", "2/3"))}</div>')
     # 3. question
     choix = "".join(f'<div class="ch"><b>{e(x.split(" · ", 1)[0])}</b>{e(x.split(" · ", 1)[1])}</div>' for x in q["choix"])
     p3 = doc(f'<div class="bg" style="background-image:url(c2.jpg);background-position:50% 50%;filter:blur(22px) brightness(.3);transform:scale(1.15)"></div>'
