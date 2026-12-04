@@ -94,3 +94,9 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Les posts **manuels** (Paul Walker ven. 18 h, crabe dim. 12 h, Le Déclic ven./sam. 15 h et 15 h 10) ont été retirés de Metricool : Yohann les publie directement depuis TikTok/Instagram avec le kit `kit/2026-12-04/` (page artifact « Kit de publication »).
 - Le compteur n'a pas bougé après le post manuel des flamants (18 h 37) : les posts manuels (notification) ne comptent peut-être pas. À vérifier avant de conclure.
 - **Jusqu'au 1er janvier : ne plus rien programmer de nouveau dans Metricool.** La veille livre un kit manuel (images + légende prête à copier + rappel sur le téléphone) au lieu de programmer.
+
+## Test de format : 1 image contre carrousel (décidé le 4 déc. 2026)
+- Repérés chez d'autres créateurs : posts d'1 seule image (carte + flèche/cercle + phrase qui ne révèle rien), avec presque autant d'enregistrements que de likes (@harkos249 : 15,5 k likes / 16,3 k enregistrements ; @gtavitipznclipz : 394 k / 369 k, mais code 9853 invérifiable, probable appât : ne pas reprendre).
+- Test : sam. 5 déc. 16 h « Secret du jour » Tiki Touchdown en 1 image (images/flash-tiki-1image), suspense gardé (Yohann : « laisse le suspense »). Comparer les enregistrements avec les carrousels 3 slides la semaine suivante.
+- Accroche « Mandy » (voisine de Jason, gtadb L1018) très utilisée par les posts viraux : sujet à faire.
+- Pistes de codes à confirmer (1 source pour l'instant, Gameboost) : garage de Vanessa 92665 (La Perle, Growler rose), garage de la maison de fête de Key Lento 092319 (Spiderweb Coquette).
