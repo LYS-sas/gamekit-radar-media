@@ -100,3 +100,8 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Test : sam. 5 déc. 16 h « Secret du jour » Tiki Touchdown en 1 image (images/flash-tiki-1image), suspense gardé (Yohann : « laisse le suspense »). Comparer les enregistrements avec les carrousels 3 slides la semaine suivante.
 - Accroche « Mandy » (voisine de Jason, gtadb L1018) très utilisée par les posts viraux : sujet à faire.
 - Pistes de codes à confirmer (1 source pour l'instant, Gameboost) : garage de Vanessa 92665 (La Perle, Growler rose), garage de la maison de fête de Key Lento 092319 (Spiderweb Coquette).
+
+## Compteur Metricool (veille du 4 déc. 2026, 19 h 45)
+- Bandeau : **15 de vos 20** publications ce mois-ci (13 le 3 au soir, puis 3 posts automatiques publiés le 4 : bowling, voitures en or, Lucia). Les posts manuels (notification) ne semblent pas compter.
+- Restent 4 posts automatiques programmés (sam. 10 h, 12 h, 18 h ; dim. 10 h) → 19/20 : **1 place automatique libre** en décembre, à n'utiliser qu'avec l'accord de Yohann.
+- Préparés le 4 au soir (en attente de son ok) : Code du jour #4 voiture Spider-Man / Spiderweb Coquette, code 092319 (images/flash-spider), et « Méfie-toi de Mandy » en 1 image, théorie non confirmée (images/flash-mandy-1image).
