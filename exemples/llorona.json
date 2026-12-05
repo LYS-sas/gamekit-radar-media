@@ -2,7 +2,7 @@
  "sortie": "/home/claude/serie/carrousels/llorona",
  "etiquette": "ÉTAPE",
  "couverture": {
-  "image": "flash/llorona/couv_carte.jpg",
+  "image": "ia/llorona/couv.jpg",
   "pos": "50%",
   "etiquette": "GTA 6 · FANTÔME 👻",
   "titre": "Ne roule pas|seul ici|à 3 h du matin",
@@ -34,7 +34,9 @@
    "num": "4",
    "etiquette": "LA SCÈNE",
    "titre": "Elle monte|avec toi",
-   "texte": "Le moteur cale. Elle rampe jusqu'au [[pare-brise]] et disparaît. Sors et appelle-la : des [[pleurs]] sortent de la radio. Remonte… elle est [[sur le siège passager]]."
+   "texte": "Le moteur cale. Elle rampe jusqu'au [[pare-brise]] et disparaît. Sors et appelle-la : des [[pleurs]] sortent de la radio. Remonte… elle est [[sur le siège passager]].",
+   "image": "ia/llorona/passagere.jpg",
+   "pos": "50%"
   },
   {
    "num": "5",
@@ -49,6 +51,7 @@
   "cta": "ABONNE-TOI : 3 POSTS PAR JOUR",
   "sources": "Sources : GTA BOOM, GameBoost, Cut.pro, Hold to Reset, NoobFeed (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0), zone approximative. Pas toujours au rendez-vous : réessaie plusieurs nuits.",
   "top": 340,
-  "taille": 104
+  "taille": 104,
+  "mention": "⚠️ Couverture et slide 5 : illustrations générées par IA, pas des captures du jeu."
  }
 }
