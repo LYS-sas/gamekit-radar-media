@@ -122,3 +122,8 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 ## Posts tendance du 5 déc. (planning réorganisé)
 - Dim 6 12h Palm Hunt 25 000 $ (crabe décalé au mar. 8 12h) ; Lun 7 16h glitch d'argent (Spider décalé au mar. 8 10h) ; Mar 8 18h La Llorona ; Mer 9 18h Game Awards (pronostic chiffré). Jeu 10 au soir : résultats des Game Awards à préparer après la cérémonie.
 - Canva et ElevenLabs : plus de crédits ce mois-ci → pas d'image IA ; Llorona en carte + fonds radar.
+
+## Mise à jour 5 déc. 12h30
+- Ouragans (auto Metricool sam. 12h) : ÉCHEC « photo_pull_failed », rien en ligne → ajouté au kit (sam. 13h, manuel).
+- Priorités revues : Palm Hunt avancé à sam. 16h (urgence 10 déc.), Tiki → dim. 12h, Paul Walker (non publié ven.) → mer. 12h.
+- Images floues : cause probable = miniatures du kit enregistrées au lieu des images en grand ; rappeler « Autoriser les importations de haute qualité », Économiseur de données coupé, wifi.
