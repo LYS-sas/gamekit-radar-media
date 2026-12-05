@@ -105,3 +105,8 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Bandeau : **15 de vos 20** publications ce mois-ci (13 le 3 au soir, puis 3 posts automatiques publiés le 4 : bowling, voitures en or, Lucia). Les posts manuels (notification) ne semblent pas compter.
 - Restent 4 posts automatiques programmés (sam. 10 h, 12 h, 18 h ; dim. 10 h) → 19/20 : **1 place automatique libre** en décembre, à n'utiliser qu'avec l'accord de Yohann.
 - Préparés le 4 au soir (en attente de son ok) : Code du jour #4 voiture Spider-Man / Spiderweb Coquette, code 092319 (images/flash-spider), et « Méfie-toi de Mandy » en 1 image, théorie non confirmée (images/flash-mandy-1image).
+
+## YouTube Shorts (5 déc. 2026)
+- ⚠️ La chaîne YouTube reliée à la marque Metricool GAMEKIT RADAR (UCHaC3iQZUwnLTJ39nU_0pPQ) est **Ti Colibri (@TiColibriKids)**, la chaîne enfants. Ne jamais y programmer de contenu GTA. Il faut une chaîne GAMEKIT RADAR à part (Yohann la crée lui-même).
+- Shorts fabriqués depuis les carrousels avec `outils/short_carrousel.py` (slides + transition glissée + barre de progression, sans son, moins de 60 s). Yohann ajoute le son dans l'appli YouTube et publie à la main (quota Metricool).
+- Lot 1 : flamants, Paul Walker (ff), montres → `kit/2026-12-04/shorts/`. « Contenu modifié ou synthétique » = Oui (images IA), « conçu pour les enfants » = Non.
