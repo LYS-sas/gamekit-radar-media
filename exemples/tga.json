@@ -1,0 +1,8 @@
+{"sortie": "/home/claude/serie/carrousels/tga", "etiquette": "INFO",
+ "couverture": {"image": "officiel/Vice_City_11.jpg", "pos": "35%", "etiquette": "GTA 6 · GAME AWARDS", "titre": "GTA 6 peut|tout rafler|jeudi", "sous_titre": "8 nominations", "swipe": "Les catégories →"},
+ "pages": [
+  {"num": "1", "etiquette": "LES 8", "titre": "Les 8|catégories", "image": "officiel/Vice_City_08.jpg", "pos": "50%", "texte": "[[Jeu de l'année]], réalisation, scénario, direction artistique, musique, son, performance d'acteur, action-aventure. Aucun jeu n'en a autant."},
+  {"num": "2", "etiquette": "LES RIVAUX", "titre": "Face à qui ?", "image": "officiel/Vice_City_27.jpg", "pos": "50%", "texte": "Pour le jeu de l'année : 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem et Zelda: Ocarina of Time. Verdict [[jeudi 10 déc.]] à Los Angeles."}
+ ],
+ "fin": {"titre": "Ton|pronostic ?", "question": "GTA 6 gagne combien de trophées sur 8 ? Réponds juste un chiffre 👇", "cta": "ABONNE-TOI : LES RÉSULTATS JEUDI", "sources": "Sources : eXputer, Bloxodes, EarlyGame, VGC (nov.-déc. 2026).|Images : Rockstar Games (captures officielles).", "top": 360, "taille": 120}
+}

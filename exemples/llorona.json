@@ -1,0 +1,54 @@
+{
+ "sortie": "/home/claude/serie/carrousels/llorona",
+ "etiquette": "ÉTAPE",
+ "couverture": {
+  "image": "flash/llorona/couv_carte.jpg",
+  "pos": "50%",
+  "etiquette": "GTA 6 · FANTÔME 👻",
+  "titre": "Ne roule pas|seul ici|à 3 h du matin",
+  "sous_titre": "Elle t'attend",
+  "swipe": "Qui elle est, et où →"
+ },
+ "pages": [
+  {
+   "num": "1",
+   "etiquette": "ELLE EXISTE",
+   "titre": "La dame|de la route",
+   "texte": "Pâle, longs cheveux noirs, elle [[rampe sur la route]]. Les joueurs l'appellent [[La Llorona]], la pleureuse des légendes d'Amérique latine. Rockstar ne lui a donné aucun nom."
+  },
+  {
+   "num": "2",
+   "etiquette": "OÙ ?",
+   "titre": "Nord de la carte",
+   "carte": "flash/llorona/carte.jpg",
+   "carte_h": 760,
+   "texte": "Comté de Lummox, près du mont Kalaga : la route [[au nord du magasin de Bret]]. Son marqueur apparaît après son SMS au [[chapitre 2]]. Vue aussi autour de Grayson."
+  },
+  {
+   "num": "3",
+   "etiquette": "QUAND ?",
+   "titre": "Entre 1 h|et 4 h",
+   "texte": "Heure du jeu. En voiture, [[seul]] et doucement : renvoie Lucia depuis le menu du couple. À deux-roues, elle ne vient pas. [[Brouillard vert]] et lampadaires qui clignotent = elle arrive."
+  },
+  {
+   "num": "4",
+   "etiquette": "LA SCÈNE",
+   "titre": "Elle monte|avec toi",
+   "texte": "Le moteur cale. Elle rampe jusqu'au [[pare-brise]] et disparaît. Sors et appelle-la : des [[pleurs]] sortent de la radio. Remonte… elle est [[sur le siège passager]]."
+  },
+  {
+   "num": "5",
+   "etiquette": "LE PIÈGE",
+   "titre": "Ta voiture|est maudite",
+   "texte": "La voiture reste [[hantée]] : elle peut surgir du coffre, les phares s'allument seuls. Pour t'en débarrasser : la vendre ou la [[brûler]]… et tu l'entends hurler 😱 Aucune récompense."
+  }
+ ],
+ "fin": {
+  "titre": "Tu oses|y aller seul ? 👻",
+  "question": "Tu tiens combien de secondes avant de fuir ? 👇",
+  "cta": "ABONNE-TOI : 3 POSTS PAR JOUR",
+  "sources": "Sources : GTA BOOM, GameBoost, Cut.pro, Hold to Reset, NoobFeed (déc. 2026).|Carte : Rockstar Games · gtadb.org (CC BY 4.0), zone approximative. Pas toujours au rendez-vous : réessaie plusieurs nuits.",
+  "top": 340,
+  "taille": 104
+ }
+}

@@ -118,3 +118,7 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Questions A/B/C : 0 commentaire. Préférer « ton score / ton niveau / tu oses ? ».
 - 9 abonnés seulement : ajouter des séries (« partie 2 demain »), épingler les 3 meilleurs posts (Yohann, changement de profil).
 - Veille 5 déc. : Palm Hunt Turtle Beach 25 000 $ (jusqu'au 10 déc.), Game Awards 10 déc. (GTA 6 : 8 nominations), La Llorona (fantôme 1 h–4 h, Lummox County), glitch du sac de butin, pub Thanksgiving (Noël ?), « sideways expansion » (DLC non annoncé).
+
+## Posts tendance du 5 déc. (planning réorganisé)
+- Dim 6 12h Palm Hunt 25 000 $ (crabe décalé au mar. 8 12h) ; Lun 7 16h glitch d'argent (Spider décalé au mar. 8 10h) ; Mar 8 18h La Llorona ; Mer 9 18h Game Awards (pronostic chiffré). Jeu 10 au soir : résultats des Game Awards à préparer après la cérémonie.
+- Canva et ElevenLabs : plus de crédits ce mois-ci → pas d'image IA ; Llorona en carte + fonds radar.

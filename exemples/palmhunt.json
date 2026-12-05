@@ -1,0 +1,63 @@
+{
+ "sortie": "/home/claude/serie/carrousels/palmhunt",
+ "etiquette": "ÉTAPE",
+ "couverture": {
+  "image": "officiel/Vice_City_22.jpg",
+  "pos": "100%",
+  "etiquette": "GTA 6 · CONCOURS",
+  "titre": "Ce palmier|vaut 25 000 $",
+  "sous_titre": "En vrai 💰",
+  "swipe": "Jusqu'au 10 déc. : comment participer →"
+ },
+ "pages": [
+  {
+   "num": "1",
+   "etiquette": "C'EST QUOI ?",
+   "titre": "25 000 $|en cash",
+   "image": "officiel/Vice_City_26.jpg",
+   "pos": "40%",
+   "texte": "Turtle Beach (casques gaming) paie [[25 000 $]] à celui qui photographie dans GTA 6 le palmier qui ressemble [[le plus à son logo]]. Concours de la marque, pas de Rockstar."
+  },
+  {
+   "num": "2",
+   "etiquette": "LA CIBLE",
+   "titre": "Le palmier|du logo",
+   "image": "officiel/Vice_City_24.jpg",
+   "pos": "100%",
+   "texte": "Le logo Turtle Beach : [[un palmier seul]] dans un triangle à l'envers. Le site compare la position et la [[courbure du tronc]], le nombre et l'[[angle des palmes]], la silhouette."
+  },
+  {
+   "num": "3",
+   "etiquette": "LA PHOTO",
+   "titre": "La photo|parfaite",
+   "image": "officiel/Leonida_Keys_03.jpg",
+   "pos": "15%",
+   "texte": "Mode photo ou capture de la console. [[Un seul palmier au centre]], entier des feuilles au tronc, net et bien éclairé. Interdit : filtre, retouche, IA."
+  },
+  {
+   "num": "4",
+   "etiquette": "PARTICIPER",
+   "titre": "Envoie|ta photo",
+   "image": "officiel/Vice_City_15.jpg",
+   "pos": "50%",
+   "texte": "Inscris-toi sur [[turtlebeachpalmhunt.com]] : jusqu'à [[3 photos par jour]], et le site te donne un [[score en %]]. Fin le [[10 déc.]] à 23 h 59, heure de New York."
+  },
+  {
+   "num": "5",
+   "etiquette": "LA FINALE",
+   "titre": "Qui gagne ?",
+   "image": "officiel/Vice_City_10.jpg",
+   "pos": "50%",
+   "texte": "À [[98,8 %]] ou plus, ta meilleure photo passe en finale. Un vrai [[arboriste]] note les finalistes : palmes 40 %, courbure du tronc 25 %, silhouette 25 %, créativité 10 %."
+  }
+ ],
+ "fin": {
+  "titre": "Ton palmier|fait combien ? 🌴",
+  "question": "Poste ton score en % en commentaire 👇",
+  "cta": "ABONNE-TOI : 3 POSTS PAR JOUR",
+  "mention": "Règlement : être majeur, dans un pays où Turtle Beach et GTA 6 sont vendus. Vérifie sur le site avant de jouer.",
+  "sources": "Sources : SlashGear, GamerFuzion, Notebookcheck, iPhone in Canada, CGMagazine (déc. 2026).|Images : Rockstar Games (captures officielles).",
+  "top": 320,
+  "taille": 100
+ }
+}

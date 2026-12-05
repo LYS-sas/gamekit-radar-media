@@ -1,0 +1,63 @@
+{
+ "sortie": "/home/claude/serie/carrousels/glitch",
+ "etiquette": "ÉTAPE",
+ "couverture": {
+  "image": "argent/clips/ATM_officiel.jpg",
+  "pos": "50%",
+  "etiquette": "GTA 6 · ARGENT",
+  "titre": "Le glitch|d'argent|marche encore",
+  "sous_titre": "Près de 100 000 $ le sac",
+  "swipe": "Fais-le avant le patch →"
+ },
+ "pages": [
+  {
+   "num": "1",
+   "etiquette": "ÉTAPE 1",
+   "titre": "Remplis|un sac",
+   "image": "officiel/Vice_City_09.jpg",
+   "pos": "50%",
+   "texte": "Braque un endroit avec [[bijoux, drogue ou billets marqués]] pour remplir un sac de butin. Puis éloigne-toi : la police ne doit pas t'interrompre."
+  },
+  {
+   "num": "2",
+   "etiquette": "ÉTAPE 2",
+   "titre": "Lâche|le sac",
+   "image": "officiel/Vice_City_22.jpg",
+   "pos": "50%",
+   "texte": "Accroupis-toi et [[lâche le stick gauche]]. Roue des armes, [[R1 / RB]] pour les objets, survole le sac et maintiens [[Rond / B]] pour le poser."
+  },
+  {
+   "num": "3",
+   "etiquette": "ÉTAPE 3",
+   "titre": "Ramasse-le",
+   "image": "officiel/Vice_City_17.jpg",
+   "pos": "50%",
+   "texte": "Sans toucher le stick gauche, vise le sac avec le [[stick droit]] et ramasse-le. Sa valeur grimpe : 10 000 $, 20 000 $, 30 000 $…"
+  },
+  {
+   "num": "4",
+   "etiquette": "ÉTAPE 4",
+   "titre": "Répète",
+   "image": "officiel/Vice_City_27.jpg",
+   "pos": "50%",
+   "texte": "Recommence [[8 à 12 fois]], jusqu'à ce que le sac soit plein et que la valeur ne bouge plus. Vérifie le montant dans la [[roue des objets]]."
+  },
+  {
+   "num": "5",
+   "etiquette": "ÉTAPE 5",
+   "titre": "Vends|chez Tyrone",
+   "image": "officiel/Vice_City_03.jpg",
+   "pos": "50%",
+   "texte": "Tyrone (La Perle) rachète ton butin après la mission « Here, Kitty Kitty » ([[chapitre 3]]). Un testeur a touché [[122 400 $]] pour un seul sac."
+  }
+ ],
+ "fin": {
+  "titre": "Ton record|en un sac ? 💸",
+  "question": "Dis ton montant en commentaire 👇",
+  "cta": "ABONNE-TOI : 3 POSTS PAR JOUR",
+  "mention": "⚠️ Testé après le patch 01.003.000. Rockstar peut le corriger à tout moment : sauvegarde avant.",
+  "sources": "Sources : Insider Gaming, GTA BOOM, Player.One, Playday (déc. 2026).|Images : Rockstar Games (captures officielles).",
+  "top": 340,
+  "taille": 104
+ }
+}
