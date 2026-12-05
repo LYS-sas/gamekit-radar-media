@@ -110,3 +110,11 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - ⚠️ La chaîne YouTube reliée à la marque Metricool GAMEKIT RADAR (UCHaC3iQZUwnLTJ39nU_0pPQ) est **Ti Colibri (@TiColibriKids)**, la chaîne enfants. Ne jamais y programmer de contenu GTA. Il faut une chaîne GAMEKIT RADAR à part (Yohann la crée lui-même).
 - Shorts fabriqués depuis les carrousels avec `outils/short_carrousel.py` (slides + transition glissée + barre de progression, sans son, moins de 60 s). Yohann ajoute le son dans l'appli YouTube et publie à la main (quota Metricool).
 - Lot 1 : flamants, Paul Walker (ff), montres → `kit/2026-12-04/shorts/`. « Contenu modifié ou synthétique » = Oui (images IA), « conçu pour les enfants » = Non.
+
+## Bilan TikTok du 5 déc. 2026 (TikTok Studio, 9 h Martinique)
+- Lucia « ta relation change la fin » : 4 306 vues, 115 likes, 8 com., 15 partages, **143 enregistrements**, 24,6 s de visionnage moyen, +3 abonnés. Seul post avec des commentaires (question « ton niveau sur 4 »).
+- Voitures en or 1 229 vues / 38 enreg. ; Profil criminel 1 505 vues dont **15 % via la recherche** (« comment baisser son profil criminel gta 6 ») ; Tallaloko 700 / 31 enreg. ; Toilettes 515 ; Hélico 623 ; VC2002 662 ; Bowling 427.
+- Vidéos diaporama + voix : 62 à 78 vues chacune → sur TikTok, rester en carrousel photo.
+- Questions A/B/C : 0 commentaire. Préférer « ton score / ton niveau / tu oses ? ».
+- 9 abonnés seulement : ajouter des séries (« partie 2 demain »), épingler les 3 meilleurs posts (Yohann, changement de profil).
+- Veille 5 déc. : Palm Hunt Turtle Beach 25 000 $ (jusqu'au 10 déc.), Game Awards 10 déc. (GTA 6 : 8 nominations), La Llorona (fantôme 1 h–4 h, Lummox County), glitch du sac de butin, pub Thanksgiving (Noël ?), « sideways expansion » (DLC non annoncé).
