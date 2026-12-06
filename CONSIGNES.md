@@ -148,3 +148,8 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Chaque image IA porte l'étiquette « Image IA », la dernière slide le dit, et le bouton « Contenu généré par l'IA » est activé.
 - Budget : 275 crédits par image 2K (9:16) ; viser 2 à 4 images IA par carrousel.
 - 6 déc. : Montres (slides 3 et 6), Glitch (slides 2 à 5), Janjak et Spider (slide 3) passés en mixte.
+
+## Veille du 6 déc. (19h41)
+- Metricool : quota gratuit ATTEINT (20/20). Erreurs « You have reached your Metricool account limit » : tisserand (IG, 6 déc. 15h10) et un doublon Ouragans TikTok (6 déc. 16h, créé le 5 déc. 21h54, pas par Claude). Tous les posts Le Déclic programmés du 7 au 19 déc. (IG) vont échouer jusqu'au 1er janvier, sauf passage à un plan payant ou publication manuelle. Rien modifié sans accord.
+- TikTok (Studio, 19h45) : Lucia 5 470 vues · Ouragans 1 474 (48 j'aime, 5 comm.) · Voitures en or 1 406 · Scarface (ancien) 779 · Tank 469 (publié sam. 22h48) · Cascara 444 · Marbelle 141 (auto, 10h). Montres 18h et Scarface v3 pas encore publiés.
+- Hyde Island ajouté au kit (jeu. 10, 18h) avec l'ok de Yohann. Pennywise prêt (7 slides, 4 images IA, carte zone approx.), proposé jeu. 12h, en attente de son ok.
