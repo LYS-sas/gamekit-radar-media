@@ -132,3 +132,7 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Ouragans (9 images) : échec total (photo_pull_failed). Scarface (8 images) : publié mais incomplet (signalé par Yohann). Cascara (3 images) : OK.
 - Règle : tout carrousel TikTok de plus de 3 images passe en publication manuelle via le kit. Metricool seulement pour 1 à 3 images.
 - Scarface complet ajouté au kit (dim. 6, 15h) pour republication après suppression de l'ancien, si Yohann le décide.
+
+## Règle images (5 déc. 23h, demande de Yohann : « fais vraiment attention »)
+- Plus jamais de slide texte sur fond noir : chaque slide a une image (officielle recadrée avec outils/cadre.py pour garder le sujet au-dessus du texte, sinon image IA marquée).
+- Contrôle automatique avant livraison : zone y 240-560 ni uniforme ni noire (script d'audit dans la session). 5 déc. : Scarface, Crabe, Paul Walker, Llorona, Tank, Hyde Island corrigés, 0 slide vide.
