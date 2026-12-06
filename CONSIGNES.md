@@ -127,3 +127,8 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Ouragans (auto Metricool sam. 12h) : ÉCHEC « photo_pull_failed », rien en ligne → ajouté au kit (sam. 13h, manuel).
 - Priorités revues : Palm Hunt avancé à sam. 16h (urgence 10 déc.), Tiki → dim. 12h, Paul Walker (non publié ven.) → mer. 12h.
 - Images floues : cause probable = miniatures du kit enregistrées au lieu des images en grand ; rappeler « Autoriser les importations de haute qualité », Économiseur de données coupé, wifi.
+
+## Metricool + carrousels TikTok (5 déc. 20h40)
+- Ouragans (9 images) : échec total (photo_pull_failed). Scarface (8 images) : publié mais incomplet (signalé par Yohann). Cascara (3 images) : OK.
+- Règle : tout carrousel TikTok de plus de 3 images passe en publication manuelle via le kit. Metricool seulement pour 1 à 3 images.
+- Scarface complet ajouté au kit (dim. 6, 15h) pour republication après suppression de l'ancien, si Yohann le décide.
