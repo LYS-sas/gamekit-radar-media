@@ -79,7 +79,12 @@ def rendre(cfg):
              f'<div class="d2">{e(inf["texte"])}</div></div><div class="pg">{e(inf.get("pg", "2/3"))}</div>')
     # 3. question
     choix = "".join(f'<div class="ch"><b>{e(x.split(" · ", 1)[0])}</b>{e(x.split(" · ", 1)[1])}</div>' for x in q["choix"])
-    p3 = doc(f'<div class="bg" style="background-image:url(c2.jpg);background-position:50% 50%;filter:blur(22px) brightness(.3);transform:scale(1.15)"></div>'
+    if q.get("image"):  # illustration (IA ou officielle) derrière la question, légèrement assombrie
+        shutil.copy(ch(q["image"]), f"{out}/q3.jpg")
+        fond3 = '<div class="bg" style="background-image:url(q3.jpg);background-position:50% 50%;filter:brightness(.6)"></div>'
+    else:
+        fond3 = '<div class="bg" style="background-image:url(c2.jpg);background-position:50% 50%;filter:blur(22px) brightness(.3);transform:scale(1.15)"></div>'
+    p3 = doc(f'{fond3}'
              f'<div class="q"><div class="rg"><span class="pl">{e(q.get("pill", "À TOI"))}</span></div>{ci.titre(q["titre"])}<div class="qq">{e(q["question"])}</div>{choix}'
              f'<div class="cta2">{e(q.get("cta", "ABONNE-TOI : UN SECRET CHAQUE MATIN"))}</div></div>'
              f'<div class="src2">{e(q["sources"]).replace("|", "<br>")}</div><div class="pg">3/3</div>')
@@ -89,7 +94,7 @@ def rendre(cfg):
                         "--window-size=1080,1920", f"--screenshot={out}/{nom}.png", "file://" + fp], capture_output=True, timeout=90)
         subprocess.run(["ffmpeg", "-v", "0", "-y", "-i", f"{out}/{nom}.png", "-q:v", "2", f"{out}/{nom}.jpg"])
         os.remove(f"{out}/{nom}.png"); os.remove(fp)
-    for x in ("f1.jpg", "c2.jpg", "qr.png"):
+    for x in ("f1.jpg", "c2.jpg", "qr.png", "q3.jpg"):
         if os.path.exists(f"{out}/{x}"): os.remove(f"{out}/{x}")
     from PIL import Image, ImageDraw
     S = Image.new("RGB", (3 * 360, 640), "black")
