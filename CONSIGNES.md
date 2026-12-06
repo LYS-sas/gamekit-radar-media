@@ -136,3 +136,4 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 ## Règle images (5 déc. 23h, demande de Yohann : « fais vraiment attention »)
 - Plus jamais de slide texte sur fond noir : chaque slide a une image (officielle recadrée avec outils/cadre.py pour garder le sujet au-dessus du texte, sinon image IA marquée).
 - Contrôle automatique avant livraison : zone y 240-560 ni uniforme ni noire (script d'audit dans la session). 5 déc. : Scarface, Crabe, Paul Walker, Llorona, Tank, Hyde Island corrigés, 0 slide vide.
+- 5 déc. 22h45 : Palm Hunt annulé par Yohann (éligibilité France non confirmée, site affichant « paused/closed »). Remplacé dim. 6, 12h par le Tank (validé).
