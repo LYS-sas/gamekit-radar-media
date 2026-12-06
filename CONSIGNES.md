@@ -142,3 +142,9 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Causes trouvées : couvertures Ouragans et Glitch faites à partir d'images web de 1067x600 (agrandies x3,2) ; recadrages zoomés sur des sources 1920 (jusqu'à x2,4).
 - Règle : sources officielles en 4K uniquement (dossier du Mac ~/Downloads/GTAVI_Screenshots, copie officiel4k/), agrandissement max x1,8, accentuation auto au-delà de x1,25 (outils/cadre.py). Contrôle de la taille des sources avant chaque rendu.
 - Côté TikTok : importer les fichiers pleine taille (jamais les miniatures du kit ni des captures d'écran), « importations haute qualité » activé, économiseur de données coupé, wifi.
+
+## Mélange d'images (6 déc., demande de Yohann)
+- Ne pas utiliser que les images officielles : chaque carrousel mélange cartes + images officielles (lieux réels) + illustrations ElevenLabs (scènes, objets, actions). Jamais Jason, Lucia, logos ni interface du jeu en IA.
+- Chaque image IA porte l'étiquette « Image IA », la dernière slide le dit, et le bouton « Contenu généré par l'IA » est activé.
+- Budget : 275 crédits par image 2K (9:16) ; viser 2 à 4 images IA par carrousel.
+- 6 déc. : Montres (slides 3 et 6), Glitch (slides 2 à 5), Janjak et Spider (slide 3) passés en mixte.
