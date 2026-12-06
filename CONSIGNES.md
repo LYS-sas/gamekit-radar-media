@@ -137,3 +137,8 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Plus jamais de slide texte sur fond noir : chaque slide a une image (officielle recadrée avec outils/cadre.py pour garder le sujet au-dessus du texte, sinon image IA marquée).
 - Contrôle automatique avant livraison : zone y 240-560 ni uniforme ni noire (script d'audit dans la session). 5 déc. : Scarface, Crabe, Paul Walker, Llorona, Tank, Hyde Island corrigés, 0 slide vide.
 - 5 déc. 22h45 : Palm Hunt annulé par Yohann (éligibilité France non confirmée, site affichant « paused/closed »). Remplacé dim. 6, 12h par le Tank (validé).
+
+## Qualité des images (5 déc. 23h)
+- Causes trouvées : couvertures Ouragans et Glitch faites à partir d'images web de 1067x600 (agrandies x3,2) ; recadrages zoomés sur des sources 1920 (jusqu'à x2,4).
+- Règle : sources officielles en 4K uniquement (dossier du Mac ~/Downloads/GTAVI_Screenshots, copie officiel4k/), agrandissement max x1,8, accentuation auto au-delà de x1,25 (outils/cadre.py). Contrôle de la taille des sources avant chaque rendu.
+- Côté TikTok : importer les fichiers pleine taille (jamais les miniatures du kit ni des captures d'écran), « importations haute qualité » activé, économiseur de données coupé, wifi.
