@@ -153,3 +153,8 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Metricool : quota gratuit ATTEINT (20/20). Erreurs « You have reached your Metricool account limit » : tisserand (IG, 6 déc. 15h10) et un doublon Ouragans TikTok (6 déc. 16h, créé le 5 déc. 21h54, pas par Claude). Tous les posts Le Déclic programmés du 7 au 19 déc. (IG) vont échouer jusqu'au 1er janvier, sauf passage à un plan payant ou publication manuelle. Rien modifié sans accord.
 - TikTok (Studio, 19h45) : Lucia 5 470 vues · Ouragans 1 474 (48 j'aime, 5 comm.) · Voitures en or 1 406 · Scarface (ancien) 779 · Tank 469 (publié sam. 22h48) · Cascara 444 · Marbelle 141 (auto, 10h). Montres 18h et Scarface v3 pas encore publiés.
 - Hyde Island ajouté au kit (jeu. 10, 18h) avec l'ok de Yohann. Pennywise prêt (7 slides, 4 images IA, carte zone approx.), proposé jeu. 12h, en attente de son ok.
+
+## Qualité, suite (7 déc. 18h30) : export JPEG 4:4:4
+- Les slides finales sortaient en JPEG 4:2:0 (ffmpeg -q:v 2) : la couleur était sous-échantillonnée, d'où des textes cyan/jaunes baveux, encore dégradés par la compression TikTok.
+- Export désormais en JPEG qualité 96, sous-échantillonnage 4:4:4 (PIL, subsampling=0) dans carrousel_image.py et carrousel_flash.py.
+- Re-rendus : Crabe, Llorona (couverture conservée), Paul Walker, TGA, Hyde Island, Pennywise, Montres, Scarface, Spider.

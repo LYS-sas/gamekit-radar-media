@@ -106,7 +106,7 @@ def rendre(cfg):
     for nom, h in pages.items():
         fp = f"{out}/{nom}.html"; open(fp, "w", encoding="utf-8").write(h)
         subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1", "--window-size=1080,1920", f"--screenshot={out}/{nom}.png", "file://" + fp], capture_output=True, timeout=90)
-        subprocess.run(["ffmpeg", "-v", "0", "-y", "-i", f"{out}/{nom}.png", "-q:v", "2", f"{out}/{nom}.jpg"])
+        __import__("PIL.Image", fromlist=["Image"]).open(f"{out}/{nom}.png").convert("RGB").save(f"{out}/{nom}.jpg", quality=96, subsampling=0, optimize=True)  # 4:4:4 : textes colorés nets
         os.remove(f"{out}/{nom}.png"); os.remove(fp)
     for x in os.listdir(out):
         if (x.startswith("i") or x.startswith("c")) and x.endswith(".jpg"): os.remove(f"{out}/{x}")
