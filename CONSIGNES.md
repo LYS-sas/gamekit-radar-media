@@ -158,3 +158,9 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Les slides finales sortaient en JPEG 4:2:0 (ffmpeg -q:v 2) : la couleur était sous-échantillonnée, d'où des textes cyan/jaunes baveux, encore dégradés par la compression TikTok.
 - Export désormais en JPEG qualité 96, sous-échantillonnage 4:4:4 (PIL, subsampling=0) dans carrousel_image.py et carrousel_flash.py.
 - Re-rendus : Crabe, Llorona (couverture conservée), Paul Walker, TGA, Hyde Island, Pennywise, Montres, Scarface, Spider.
+
+## Veille du 7 déc. (19h41) et revue hebdo
+- Metricool : toujours 20/20 (bloqué jusqu'au 1er janvier), rien programmé. Publication manuelle via le kit et les rappels.
+- TikTok (Studio, 19h45) : Glitch HD publié lun. 18h45 (101 vues en 5 h). Pas encore publiés : Montres, Scarface v3, Janjak, « lieu caché » en 1 image (test de format repoussé au mer. 9).
+- Revue : tableau complet dans tests.md. Couverture A (gain chiffré) devant B sur le visionnage complet et les enregistrements (3 contre 3). Posts « code / emplacement » très recherchés (Cascara 61 % de trafic recherche, Hélico 47 %). Abonnés : 12.
+- Sujet chaud du 7 déc. (une dizaine d'articles le jour même) : voitures pare-balles (Devil's Rope Gauntlet, Hog Stars Garage, Ambrosia ; Bourbon Windsor, Sound4Sound, Stockyard). Carrousel prêt (carrousels/pareballes, 8 slides, 4 images IA), en attente de l'ok de Yohann. Position du studio Sound4Sound déduite des coordonnées libertycity.net recalées sur gtadb (3 points de référence). Partie 2 promise : Tsunami Zorrusso (Peacock Bay, pneus seulement).
