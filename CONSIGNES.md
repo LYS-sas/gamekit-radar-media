@@ -164,3 +164,8 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - TikTok (Studio, 19h45) : Glitch HD publié lun. 18h45 (101 vues en 5 h). Pas encore publiés : Montres, Scarface v3, Janjak, « lieu caché » en 1 image (test de format repoussé au mer. 9).
 - Revue : tableau complet dans tests.md. Couverture A (gain chiffré) devant B sur le visionnage complet et les enregistrements (3 contre 3). Posts « code / emplacement » très recherchés (Cascara 61 % de trafic recherche, Hélico 47 %). Abonnés : 12.
 - Sujet chaud du 7 déc. (une dizaine d'articles le jour même) : voitures pare-balles (Devil's Rope Gauntlet, Hog Stars Garage, Ambrosia ; Bourbon Windsor, Sound4Sound, Stockyard). Carrousel prêt (carrousels/pareballes, 8 slides, 4 images IA), en attente de l'ok de Yohann. Position du studio Sound4Sound déduite des coordonnées libertycity.net recalées sur gtadb (3 points de référence). Partie 2 promise : Tsunami Zorrusso (Peacock Bay, pneus seulement).
+
+## Suivre les tendances (demande de Yohann, 8 déc.)
+- À chaque veille : vérifier (1) les sujets GTA 6 qui buzzent dans la presse du jour, (2) les sons et formats TikTok de la semaine (socialpilot « TikTok Trends », Tokchart), (3) l'agenda (Game Awards, patchs). Adapter sons, légendes et ordre des posts à venir, et le dire à Yohann.
+- Sons de la semaine du 8 déc. : « Can I Ride » (voitures, route), « Numbers » de TEMPOREX (histoires angoissantes « In This Town »), « Huss Huss Huss » (motivation, argent). Format à tester : « Wait, let me wipe the lens » (couverture floue, puis révélation nette).
+- Toujours une touche d'humour dans la légende et le commentaire épinglé ; plus de questions A/B/C (0 commentaire).
