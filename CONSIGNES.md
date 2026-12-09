@@ -169,3 +169,9 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - À chaque veille : vérifier (1) les sujets GTA 6 qui buzzent dans la presse du jour, (2) les sons et formats TikTok de la semaine (socialpilot « TikTok Trends », Tokchart), (3) l'agenda (Game Awards, patchs). Adapter sons, légendes et ordre des posts à venir, et le dire à Yohann.
 - Sons de la semaine du 8 déc. : « Can I Ride » (voitures, route), « Numbers » de TEMPOREX (histoires angoissantes « In This Town »), « Huss Huss Huss » (motivation, argent). Format à tester : « Wait, let me wipe the lens » (couverture floue, puis révélation nette).
 - Toujours une touche d'humour dans la légende et le commentaire épinglé ; plus de questions A/B/C (0 commentaire).
+
+## Veille du 8 déc. (faite à 22h)
+- Metricool : toujours 20/20. Metricool ne renvoie aucune stat TikTok récente (lignes vides) : relever les stats dans TikTok Studio.
+- Stats à 22h : Glitch 1 303 vues (101 la veille, il décolle), pare-balles 396 vues en 12 h, Llorona 148 en 4 h, Crabe 25 vues en 9 h (0 % de visionnage complet, 3,9 s en moyenne : rejeté dès le premier test). Hypothèses : 11 slides trop long, couverture B (promesse) moins forte que A.
+- Règle : max 8 slides, couverture A (gain chiffré) par défaut.
+- Tendances du jour : carte postale Liberty City (motel, chapitre 2, case 7 « 107 ») vue comme un teaser de GTA 7 (Dexerto 8 déc., RockstarINTEL 6 déc., EGW) ; message caché dans une chanson de la radio Circoloco (IGN) ; monument de Manifest Canyon et salle cachée (RockstarINTEL). « Housewife » toujours au sommet des sons.
