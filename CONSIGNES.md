@@ -175,3 +175,9 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Stats à 22h : Glitch 1 303 vues (101 la veille, il décolle), pare-balles 396 vues en 12 h, Llorona 148 en 4 h, Crabe 25 vues en 9 h (0 % de visionnage complet, 3,9 s en moyenne : rejeté dès le premier test). Hypothèses : 11 slides trop long, couverture B (promesse) moins forte que A.
 - Règle : max 8 slides, couverture A (gain chiffré) par défaut.
 - Tendances du jour : carte postale Liberty City (motel, chapitre 2, case 7 « 107 ») vue comme un teaser de GTA 7 (Dexerto 8 déc., RockstarINTEL 6 déc., EGW) ; message caché dans une chanson de la radio Circoloco (IGN) ; monument de Manifest Canyon et salle cachée (RockstarINTEL). « Housewife » toujours au sommet des sons.
+
+## Veille du 9 déc. : résultat du test 1 image
+- « Lieu caché » en 1 image (mer. 10h19) : 2 226 vues en 9 h, 43,8 % de visionnage complet (record du compte), 26 enregistrements, 6 partages, 98,8 % « Pour toi ».
+- Même jour en carrousel : filles du trailer 394 vues en 5 h (21,2 %, 5 enregistrements), Game Awards 120 vues en 2 h. Veille : pare-balles 415, Llorona 501, Crabe 50.
+- Conclusion provisoire (1 seul test) : le format 1 image « énigme sans spoiler » touche bien plus de monde. À confirmer avec 2 ou 3 autres posts 1 image avant de changer la stratégie.
+- Metricool : toujours 20/20.
