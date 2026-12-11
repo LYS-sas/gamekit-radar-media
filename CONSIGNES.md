@@ -181,3 +181,9 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Même jour en carrousel : filles du trailer 394 vues en 5 h (21,2 %, 5 enregistrements), Game Awards 120 vues en 2 h. Veille : pare-balles 415, Llorona 501, Crabe 50.
 - Conclusion provisoire (1 seul test) : le format 1 image « énigme sans spoiler » touche bien plus de monde. À confirmer avec 2 ou 3 autres posts 1 image avant de changer la stratégie.
 - Metricool : toujours 20/20.
+
+## Analyse du profil (11 déc., données du 7 au 9 déc.)
+- Ce qui marche : (1) enjeu personnel + guide (Lucia « change la fin » : 5 649 vues, 174 enregistrements) ; (2) énigme en 1 image (lieu caché : 2 226 vues en 9 h, 43,8 % vu en entier) ; (3) problème concret à régler (profil criminel : 1 745 vues, 19 % recherche) ; (4) déblocage avec récompense (ouragans 47 enreg., voitures en or 36).
+- Ce qui ne marche pas : carrousels trop longs (crabe 11 slides : 50 vues), vidéo (flamants : 68), lore/horreur sans gain (Marbelle 216), codes sans accroche (bowling 4 enreg.).
+- Recherche : codes et emplacements = trafic longue traîne (Cascara 61 % recherche, hélico 47 %, profil 19 %, tank 18 %). Requêtes vues : « fin gta 6 », « guide meilleure fin GTA 6 », « bunker ouragan gta 6 », « ouragan gta 6 débloquer », « scarface gta 6 » (+ requêtes en espagnol et en russe).
+- Règle : titre = la requête exacte (« code coffre X gta 6 », « où trouver X gta 6 », « comment débloquer X gta 6 »).
