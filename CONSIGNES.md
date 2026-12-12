@@ -197,3 +197,10 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Bunker du président (010317 / 2975) : déjà couvert par le post Tank. Ne pas refaire.
 - Prochaine piste (lundi) : entrepôt Black Eagle, Balsero : porte 789987, coffre 031462, pistolet Kalinga .50 + fusil M306 TMR (VICE, KeenGamer, Dexerto, gtaboss). Pas dans gtadb : position à recaler depuis libertycity (982, 377), près de l'armurerie Black Eagle.
 - Pas de nouveau patch depuis le 8 déc. (1.003.001) d'après la presse du 11.
+
+## Série tenues (11 déc. soir)
+- Tendance repérée : « TOP OUTFITS DE JASON » de @clip_off.f = 150 600 j'aime en 14 h (lookbook braquage avec prix et total). Les posts Lucia « vote 1/2/3/4 » font 100 fois moins. Thème + prix total > vote.
+- Série prête : costume à 2 899 $ (sam. 15h), kit braquage 398 $ (lun. 12h), Lucia robe dorée gratuite (mar. 12h). Mannequins IA (jamais Jason ni Lucia en IA).
+- Prix : meowdb affiche parfois le prix GTA+ (-10 %) : Big Shots Workwear 53 $ (meowdb) = 59 $ (Rankedboost). Écrire « moins de 60 $ » quand deux sources diffèrent.
+- **Crédits ElevenLabs épuisés le 11 déc. (107 restants), recharge vers le 5 janv.** Images IA d'ici là : Canva generate-image, ou images officielles + cartes.
+- Prochains looks possibles : Tommy Vercetti complet (chemise via l'easter egg + jean délavé + baskets + montre or), beach bum (le look le plus recréé), Lucia crop top jaune.
