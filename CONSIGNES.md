@@ -190,3 +190,10 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Mise à jour 11 déc. 9h (TikTok Studio) : lieu caché 1 image 8 581 vues, 236 enreg., 22 partages, 45,7 % vu en entier, 15 abonnés (record) ; Lucia 6 643 / 205 enreg. ; glitch 2 752 (13 commentaires) ; profil 1 976 ; ouragans 1 921 / 53 enreg. Abonnés : 24 (12 le 7 déc.).
 - Part de recherche : glitch 70,8 % (« glitch argent gta6 » 29 %), Cascara 65,9 % (« la cascara motel gta 6 », et en espagnol « Código 6969 caja fuerte Motel La Cáscara » 13 %), hélico 55,7 % (« helicopter gta 6 », « helicoptero gta 6 »), tank 30,8 % (« tank gta 6 », « register tank gta 6 »), profil 21 % (« comment baisser son profil criminel dans gta 6 »), ouragans 11 % (« ouragan gta 6 »). Lieu caché : 0,3 % (100 % « Pour toi »), puis des gens cherchent « maison à côté de la maison de jason ».
 - Posté tard le soir = flop (Spider-Man jeu. 20h35 : 73 vues). Garder 10h / 12h / 18h.
+
+## Veille 11 déc. (soir)
+- Correction Game Awards : les listes finales (VGC, Hypebeast, Game Rant, KeenGamer, ComicBook, Beebom) donnent **GTA 6 jeu de l'année, 8 trophées** (dont vote du public et action-aventure). Les listes en direct du 10 au soir étaient fausses ou incomplètes : toujours revérifier un palmarès le lendemain matin. Post corrigé et publié à 10h14.
+- Prêts et dans le kit : glitch argent après patch (sam. 18h), lieu caché partie 2 = 5 000 $ sous le plancher de Jason (dim. 12h), Irrécupérable (dim. 18h). La maison bizarre voisine (coffre, voiture anime) n'a qu'une source (gta6map.city) : pas traitée.
+- Bunker du président (010317 / 2975) : déjà couvert par le post Tank. Ne pas refaire.
+- Prochaine piste (lundi) : entrepôt Black Eagle, Balsero : porte 789987, coffre 031462, pistolet Kalinga .50 + fusil M306 TMR (VICE, KeenGamer, Dexerto, gtaboss). Pas dans gtadb : position à recaler depuis libertycity (982, 377), près de l'armurerie Black Eagle.
+- Pas de nouveau patch depuis le 8 déc. (1.003.001) d'après la presse du 11.
