@@ -204,3 +204,10 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Prix : meowdb affiche parfois le prix GTA+ (-10 %) : Big Shots Workwear 53 $ (meowdb) = 59 $ (Rankedboost). Écrire « moins de 60 $ » quand deux sources diffèrent.
 - **Crédits ElevenLabs épuisés le 11 déc. (107 restants), recharge vers le 5 janv.** Images IA d'ici là : Canva generate-image, ou images officielles + cartes.
 - Prochains looks possibles : Tommy Vercetti complet (chemise via l'easter egg + jean délavé + baskets + montre or), beach bum (le look le plus recréé), Lucia crop top jaune.
+
+## Scan tendances (12 déc. matin)
+- Méthode : recherche TikTok (onglets vidéo et photo, requêtes « gta 6 », « gta 6 astuce »…), puis **j'aime par heure** = j'aime / âge ; l'âge se déduit de l'ID TikTok (ID >> 32 = horodatage Unix).
+- Top du 12 déc. : Black Eagle « porte impossible à ouvrir » (@oll_ms, 7 300 j'aime/h), tenues de Jason (@clip_off.f, 6 200/h), argent illimité avec le sac (@bysankah, 1 500/h), @mohkinggta « Comment se faire X $ en N minutes » (~1 000/h en continu), réserve du survivaliste Tequesta (@nokix.real, 335K), « 5 spots où passer la nuit » (600/h).
+- Réponse : Black Eagle (dim. 15h), Tequesta (lun. 18h), boîtes de nuit (à faire), formule de titre « Comment se faire X $ en N minutes » pour l'argent.
+- Recalage libertycity → gtadb (refait) : x = 1.07204·lx − 0.00525·ly − 3665.75 ; y = −0.00176·lx + 1.07053·ly + 987.12 (3 points : Pawn & Gun PG, Woodhatch, Tech Point Tequesta ; contrôle Pegassi ±40 m). Black Eagle = landmark L2393 [-2570, 1369].
+- Réserve Tequesta : accessible quand Tequesta est débloqué (chapitre 3 selon XboxPlay). Valeur de la carte (3 000 $) : une seule source (games.gg), pas écrite sur les slides.
