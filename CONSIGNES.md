@@ -244,3 +244,9 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Règle : tout le contenu entre y 240 et y 1420, texte à gauche de x 910. C'est exactement le _controle.jpg de carrousel_image.py (zones rouges/orange) : le regarder avant chaque envoi.
 - Pages vitrine/carte : carte_h 720 max (vitrine.py fait 1080×720 par défaut ; fit="contain" pour un mannequin en pied). Couvertures vitrine : panneau 1080×720 posé à y=240 (vitrine.couverture()).
 - Tequesta publié le 13 à ~12h15 avec texte coupé : v3 envoyée, Yohann décide s'il supprime et republie.
+
+## Voitures des conteneurs SCOOP (13 déc. soir, demande « l'emplacement des conteneurs SCOOP »)
+- Post « Conteneurs SCOOP GTA 6 : 5 voitures gratuites » (kit id scc, lun. 10h) : uniquement des cartes (pas d'IA).
+- Emerus Black Widow : Port Vice City D-38 (Magic Game World, finalboss). Pixel Elegy : chantier sud de Capri, à gauche de l'armurerie Woodhatch, toilettes de chantier + palette de briques (alcasthq, Magic Game World, XboxPlay). Blue Drake Penumbra : enclos au nord du circuit de Gellhorn, portes blanches (games.gg, mobalytics) — zone large, position exacte non vérifiée. Smokescreen : chantier gtadb « Construction Site, Port Gellhorn » (-5675, 3864), cohérent avec mapmaster (« au nord de l'US-183 et du Starlet Motel ») — à confirmer. Bandito : casse au sud-est du Boone Speedway, bus scolaire, chariot élévateur (alcasthq, rankedboost, mobalytics).
+- Caliente Picador : vieux dépôt ferroviaire au nord du comté de Mariana (dexerto, gtabase, games.gg, rankedboost) mais pas de repère gtadb → seulement en bonus dans la légende.
+- gtaboss compte 378 objets SCOOP (conteneurs, caisses, boîtes), mapmaster 79 grands conteneurs. Pas de copie de leurs bases (libertycity interdit la copie et le scraping).
