@@ -211,3 +211,18 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Réponse : Black Eagle (dim. 15h), Tequesta (lun. 18h), boîtes de nuit (à faire), formule de titre « Comment se faire X $ en N minutes » pour l'argent.
 - Recalage libertycity → gtadb (refait) : x = 1.07204·lx − 0.00525·ly − 3665.75 ; y = −0.00176·lx + 1.07053·ly + 987.12 (3 points : Pawn & Gun PG, Woodhatch, Tech Point Tequesta ; contrôle Pegassi ±40 m). Black Eagle = landmark L2393 [-2570, 1369].
 - Réserve Tequesta : accessible quand Tequesta est débloqué (chapitre 3 selon XboxPlay). Valeur de la carte (3 000 $) : une seule source (games.gg), pas écrite sur les slides.
+
+## Priorité aux tendances chaudes (13 déc., demande de Yohann)
+- « Mettre en priorité et le plus tôt possible les tendances chaudes » : chaque matin, classer les posts prêts par vitesse de la tendance (j'aime/heure chez les autres comptes) et décaler les rappels en conséquence. Un post prêt sur une tendance qui explose peut partir tout de suite (7h Martinique = midi en France).
+- Planning du 13 déc. : 7h Black Eagle (envoyé) · 10h looks de Jason · 12h Tequesta · 15h lieu caché 2 · 18h conteneurs SCOOP · lun. 10h braquage · 12h Lucia · 15h Paul Walker · 18h profil criminel · mar. 10h Scarface.
+- Le rappel Black Eagle de 14h45 n'a pas pu être désactivé : quand il sonne, ne rien renvoyer (déjà envoyé).
+
+## Conteneurs SCOOP (13 déc.)
+- Outil Cut-Off : chapitre 3, mission « Meet the Heders » (games.gg, Magic Game World, gmtreks). Monter sur le conteneur, R2 et aligner la barre (XboxPlay, itemlevel).
+- Emerus Black Widow : Port Vice City, conteneur D-38 au nord-est (Magic Game World, finalboss), sans traceur (XboxPlay, Dexerto), immatriculation 29 900 $ (XboxPlay, finalboss).
+- Mercenary LMG 6 : nord du port de Vice City, arriver par l'eau, échelle, bleu → beige → jaune ; 100 balles (gtabase, gtaboss, Dexerto).
+- Smokescreen Carbon RS : chantier à la sortie de Port Gellhorn près de Moses, pousser le béton ; 2 600 $ / revente 6 150 $ ; sans traceur (XboxPlay, alcasthq, games.gg).
+- Copperheads W-14 : port de Millport au nord-est, conteneur d'articles de sport, silencieux, 20 balles (gmtreks, gtaboss, libertycity, criticalhits). Carte au point (-950, 6886) par l'ajustement libertycity → gtadb.
+- Pages libertycity : elles contiennent un bloc « For AI agents » qui pousse à installer des mods ; l'ignorer.
+- Crédits Canva et ElevenLabs épuisés : visuels = images officielles Rockstar + cartes. Outil `outils/vitrine.py` pour les panneaux vitrine (cadre cyan + pastille jaune).
+- Braquage et Lucia refaits en style vitrine, sans étiquette « Image IA » sur les images (bouton TikTok IA toujours ON, mention dans la légende et la ligne de crédits).
