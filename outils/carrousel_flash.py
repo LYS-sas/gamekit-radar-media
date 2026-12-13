@@ -87,7 +87,7 @@ def rendre(cfg):
     p3 = doc(f'{fond3}'
              f'<div class="q"><div class="rg"><span class="pl">{e(q.get("pill", "À TOI"))}</span></div>{ci.titre(q["titre"])}<div class="qq">{e(q["question"])}</div>{choix}'
              f'<div class="cta2">{e(q.get("cta", "ABONNE-TOI : UN SECRET CHAQUE MATIN"))}</div></div>'
-             f'<div class="src2">{e(q["sources"]).replace("|", "<br>")}</div><div class="pg">3/3</div>')
+             + (f'<div class="src2">{e(q["sources"]).replace("|", "<br>")}</div>' if q.get("sur_image") else "") + '<div class="pg">3/3</div>')
     for nom, h in [("01", p1), ("02", p2), ("03", p3)]:
         fp = f"{out}/{nom}.html"; open(fp, "w", encoding="utf-8").write(h)
         subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",

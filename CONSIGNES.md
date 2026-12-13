@@ -233,3 +233,8 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Prompts : « photoréaliste, format vertical 9:16 … Aucune personne, aucun texte, aucun logo, aucune marque ». Images 756×1344.
 - Images IA → bouton TikTok « Contenu généré par l'IA » ON + « Images : illustrations IA » dans la légende et la ligne de crédits ; jamais d'étiquette sur l'image.
 - Refaits le 13 déc. : Tequesta (15h), SCOOP (18h), looks de Jason (lun. 10h). Le rappel Tequesta dit encore « Pas de bouton IA » : suivre le kit (bouton IA ON). Les rappels lieu caché 2 et Black Eagle de 14h45 : contenu déjà envoyé, ne rien renvoyer.
+
+## Aucune mention ni source sur les images (13 déc., Yohann)
+- « Retire les mentions et les sources sur les images » : plus de ligne « Sources… », plus de crédit de carte, plus de mention IA sur les slides. Tout va dans la légende (le crédit gtadb CC BY 4.0 y reste obligatoire).
+- Outils modifiés : carte_radar.py (crédit seulement si "credit": true), carrousel_image.py et carrousel_flash.py (sources/mention seulement si "sur_image": true dans fin/question).
+- Re-rendus sans mention : lieu caché 2, Tequesta, SCOOP, looks de Jason, Lucia, braquage, profil criminel, Scarface, Paul Walker.

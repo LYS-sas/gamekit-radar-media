@@ -210,10 +210,11 @@ def rendre(cfg):
     d.text((24, H - 84), f"{m} m" if m < 1000 else f"{m // 1000} km", font=police(FONT, 26, "Bold"), fill="white")
     if cfg.get("encart"):
         encart(src, cfg, pts, (cx - sw / 2, cy - sh / 2, cx + sw / 2, cy + sh / 2), z)
-    fc = police(FONT, 16, "SemiBold"); cr = "Carte : Rockstar Games · gtadb.org (CC BY 4.0)"
-    cw = d.textlength(cr, font=fc)
-    d.rounded_rectangle((W - cw - 24, H - 38, W - 8, H - 10), 6, fill=(7, 11, 20, 170))
-    d.text((W - cw - 16, H - 34), cr, font=fc, fill=(255, 255, 255, 220))
+    if cfg.get("credit"):  # crédit sur l'image : désactivé par défaut (13/12, Yohann) ; l'attribution CC BY va dans la légende
+        fc = police(FONT, 16, "SemiBold"); cr = "Carte : Rockstar Games · gtadb.org (CC BY 4.0)"
+        cw = d.textlength(cr, font=fc)
+        d.rounded_rectangle((W - cw - 24, H - 38, W - 8, H - 10), 6, fill=(7, 11, 20, 170))
+        d.text((W - cw - 16, H - 34), cr, font=fc, fill=(255, 255, 255, 220))
     src.save(cfg["sortie"], quality=92)
     return cfg["sortie"], [(n, round(x), round(y)) for n, x, y in pts]
 
