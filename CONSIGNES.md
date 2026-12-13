@@ -238,3 +238,9 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - « Retire les mentions et les sources sur les images » : plus de ligne « Sources… », plus de crédit de carte, plus de mention IA sur les slides. Tout va dans la légende (le crédit gtadb CC BY 4.0 y reste obligatoire).
 - Outils modifiés : carte_radar.py (crédit seulement si "credit": true), carrousel_image.py et carrousel_flash.py (sources/mention seulement si "sur_image": true dans fin/question).
 - Re-rendus sans mention : lieu caché 2, Tequesta, SCOOP, looks de Jason, Lucia, braquage, profil criminel, Scarface, Paul Walker.
+
+## Format d'affichage TikTok : 3:4 (13 déc., capture de Yohann)
+- TikTok affiche les photos en 3:4 : sur un 1080×1920 il coupe ~235 px en haut et en bas (zone visible y 235 → 1685). Le commentaire épinglé et le pseudo se posent sur y ≈ 1420 → 1685, les boutons sur la droite (x > 925 dès y ≈ 1170).
+- Règle : tout le contenu entre y 240 et y 1420, texte à gauche de x 910. C'est exactement le _controle.jpg de carrousel_image.py (zones rouges/orange) : le regarder avant chaque envoi.
+- Pages vitrine/carte : carte_h 720 max (vitrine.py fait 1080×720 par défaut ; fit="contain" pour un mannequin en pied). Couvertures vitrine : panneau 1080×720 posé à y=240 (vitrine.couverture()).
+- Tequesta publié le 13 à ~12h15 avec texte coupé : v3 envoyée, Yohann décide s'il supprime et republie.
