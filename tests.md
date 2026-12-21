@@ -36,3 +36,29 @@ Relevé TikTok Studio du 7 déc. 2026, 19 h 45 (Martinique). Vues au moment du r
 | 7 déc. 18h45 | Glitch d'argent (HD) | 101 (5 h) | 10,5 % | 1 | 0 | 0 | 4,8 % |
 
 Abonnés : 12 le 7 déc. (9 le 5 déc.).
+
+
+## Relevé du 21 déc. 2026, 19 h 41 (partiel)
+
+Navigateur intégré indisponible au moment de la revue (Mac hors ligne) : pas d'accès à TikTok Studio. Vues = dernier chiffre TikTok Studio relevé dans le chat (20–21 déc.) ou, à défaut, Metricool (en retard de synchro). Visionnage complet, enregistrements, abonnés par post et part de recherche : non disponibles via Metricool (n.d.).
+
+| Publié le | Sujet | Slide 1 | Vues | Source | J'aime | Comm. | Visionnage complet | Enreg. | Recherche |
+|---|---|---|---|---|---|---|---|---|---|
+| 15 déc. 12h12 | Voiture Paul Walker + Charger de Dom | A | 699 | Metricool | 12 | 0 | n.d. | n.d. | n.d. |
+| 15 déc. 19h26 | Code garage 92665 (Porsche rose) | A | 519 | Metricool | 22 | 0 | n.d. | n.d. | n.d. |
+| 16 déc. 10h16 | Hôtel hanté (Silent Hill) | A | 678 | Metricool | 31 | 0 | n.d. | n.d. | n.d. |
+| 16 déc. 15h05 | Point de non-retour (5 missions) | A | 410 | Metricool | 6 | 1 | n.d. | n.d. | n.d. |
+| 17 déc. 08h56 | Entrepôt secret (11 armes) | A | 533 | Studio 20 déc. | 19 | 1 | n.d. | n.d. | n.d. |
+| 17 déc. 15h18 | Semer 5 étoiles sous l'eau | A | 1 412 | Studio 20 déc. | 5 | 0 | n.d. | n.d. | n.d. |
+| 18 déc. 09h20 | Glitch voiture rouillée du marais | A | 610 | Studio 21 déc. | 12 | 0 | n.d. | n.d. | n.d. |
+| 18 déc. 14h13 | Message caché radio | A | 1 203 | Studio 21 déc. | 20 | 2 | n.d. | n.d. | n.d. |
+| 19 déc. 10h56 | Glitch argent échelle | A | 1 704 | Studio 21 déc. | 14 | 1 | n.d. | n.d. | n.d. |
+| 20 déc. 10h39 | Gliding Man (mystère) | A | 613 | Studio 21 déc. | 24 | 1 | n.d. | n.d. | n.d. |
+| 20 déc. 13h48 | Tatouage secret (arcade) | A | 1 019 | Studio 21 déc. | 28 | 0 | n.d. | n.d. | n.d. |
+
+Posts du 21 déc. (Noël, grotte Stranger Things, fuite GTA 6 Online) : trop récents, non relevés.
+
+Abonnés (Metricool) : 15 le 9 déc., 30 le 11 déc., 42 le 14 déc., 45 le 18 déc. (+3 en 4 jours ; pas de donnée après le 18).
+
+### Bilan A/B
+Depuis le 9 déc., toutes les couvertures sont en A (gain chiffré) : plus de B à comparer cette semaine. Le test est clos de fait (A adopté au vu du bilan du 7 déc.). Pour le relancer, il faudrait publier 2–3 couvertures B (question/promesse) sur des sujets comparables.
