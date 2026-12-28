@@ -62,3 +62,28 @@ Abonnés (Metricool) : 15 le 9 déc., 30 le 11 déc., 42 le 14 déc., 45 le 18 d
 
 ### Bilan A/B
 Depuis le 9 déc., toutes les couvertures sont en A (gain chiffré) : plus de B à comparer cette semaine. Le test est clos de fait (A adopté au vu du bilan du 7 déc.). Pour le relancer, il faudrait publier 2–3 couvertures B (question/promesse) sur des sujets comparables.
+
+
+## Relevé du 28 déc. 2026, 19 h 41 (partiel)
+
+Navigateur intégré indisponible au moment de la revue (Mac hors ligne) : pas d'accès à TikTok Studio. Vues = relevé TikTok Studio du 28 déc. à 8 h 45 dans le chat, ou, à défaut, Metricool (en retard de synchro). Visionnage complet, enregistrements, abonnés par post et part de recherche : non renvoyés par Metricool (n.d.). Partages : Metricool.
+
+| Publié le | Sujet | Slide 1 | Vues | Source | J'aime | Comm. | Partages | Visionnage complet | Enreg. | Recherche |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 21 déc. 11h45 | Grotte Stranger Things | A (butin 1 800 $) | 1 262 | Metricool | 40 | 0 | 7 | n.d. | n.d. | n.d. |
+| 21 déc. 16h45 | GTA 6 Online (fuite) | A (12 missions) | 509 | Metricool | 1 | 0 | 0 | n.d. | n.d. | n.d. |
+| 23 déc. 09h12 | Backrooms (endurance à vie) | A (boost à vie) | 8 430 | Studio 28 déc. | 323 | 2 | 86 | n.d. | n.d. | n.d. |
+| 24 déc. 11h55 | OVNI (3 jauges) | A (3 stats boostées) | 531 | Studio 28 déc. | 17 | 0 | 0 | n.d. | n.d. | n.d. |
+| 25 déc. 13h25 | Noël : 5 cadeaux cachés | A (5 cadeaux) | 3 643 | Studio 28 déc. | 103 | 0 | 43 | n.d. | n.d. | n.d. |
+| 26 déc. 12h22 | Vendre une voiture | A (+190 000 $) | 442 | Studio 28 déc. | 1 | 0 | 0 | n.d. | n.d. | n.d. |
+| 27 déc. 10h26 | Mystère Nancy | A (4x4 + cash gratuit) | 469 | Studio 28 déc. | 15 | 0 | 1 | n.d. | n.d. | n.d. |
+| 28 déc. 12h (prévu) | PNJ conscient (Belville) | B (cachée depuis 2021) | non relevé | — | | | | | | |
+| 28 déc. 18h (prévu) | Jason & l'armée | B (1 dialogue caché) | non relevé | — | | | | | | |
+
+Abonnés (Metricool) : 59 le 22 déc. → 77 le 26 déc. (+18). 42 le 14 déc., 45 le 18 déc.
+
+### Bilan A/B au 28 déc.
+
+- Les 7 posts mesurés de la semaine sont tous en A (gain chiffré) : pas de comparaison A/B possible cette semaine.
+- En A, les vues vont de 442 à 8 430 : c'est le sujet qui fait l'écart, pas le style du sticker. Les sujets « mystère grand public » (Backrooms, Noël) dépassent largement les guides de quête pas à pas (OVNI, Nancy, vente : ~450–530 vues).
+- PNJ conscient et Jason (B, promesse) du 28 déc. : à relever à la revue du 4 janv.
