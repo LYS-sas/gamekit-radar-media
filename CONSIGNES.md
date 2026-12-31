@@ -256,3 +256,8 @@ python3 outils/carrousel_image.py carrousel.json # carrousel : voir exemples/car
 - Mise en place : posts programmés dans Metricool en **mode notification** (`autoPublish: false`), réseau **TikTok seul** (jamais Instagram Le Déclic ni la chaîne YouTube Ti Colibri). À l'heure prévue, Yohann reçoit la notification dans l'appli Metricool, vérifie, puis publie ; il ajoute là le son tendance et active « Contenu généré par l'IA » (Metricool ne le fait pas pour les photos).
 - Pourquoi pas l'automatique avec approbation : forfait gratuit à 20/20 jusqu'au 1er janv., le circuit d'approbation demande un forfait équipe payant, et les carrousels de plus de 3 images ont échoué en automatique.
 - Images hébergées dans `images/<sujet>-v1/`, URL raw au commit. Premiers posts : Supercar 30 déc. 12 h, Jason 30 déc. 18 h.
+
+## Metricool : quota aussi en mode notification (31 déc. 2026)
+- Les 2 posts programmés le 30 déc. en mode notification (Supercar 12 h, Jason 18 h) sont en **ERREUR « You have reached your Metricool account limit »** : le mode notification compte aussi dans le quota du forfait gratuit (20/mois), contrairement à ce qu'on pensait.
+- Yohann a publié la Supercar à la main (30 déc. 12 h 47 : 1 181 vues, 49 likes au 31 déc. 9 h, meilleur post depuis Noël). Jason pas publié.
+- 31 déc. : posts livrés par le kit (manuel). À partir du 1er janv. : quota remis à zéro → 20 posts/mois en notification (validation de Yohann), soit ~10 jours à 2 posts/jour ; au-delà, kit manuel ou forfait payant (décision de Yohann).
